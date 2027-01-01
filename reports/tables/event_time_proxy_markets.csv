@@ -1,0 +1,147 @@
+market_id,event_id,question,close_ts,cross_ts,case
+552064,26880,Israel military action against Iran by Monday?,2025-06-13 04:39:51+00:00,2025-06-13 00:00:00+00:00,iran_strike_2025_06_13
+551654,26740,Israel strikes Iranian oil in June?,2025-06-14 20:05:26+00:00,2025-06-14 15:00:00+00:00,iran_strike_2025_06_13
+549339,25818,Israel military action against Iran before 2026?,2025-06-13 04:24:09+00:00,2025-06-13 00:00:00+00:00,iran_strike_2025_06_13
+546305,24906,Israel strike on Iranian nuclear facility before July?,2025-06-13 05:29:58+00:00,2025-06-13 00:20:00+00:00,iran_strike_2025_06_13
+552085,26887,Iran strike on Israel by Monday?,2025-06-13 20:31:43+00:00,2025-06-13 18:00:00+00:00,iran_strike_2025_06_13
+551458,26671,Iran strike on Israel in June?,2025-06-13 20:31:41+00:00,2025-06-13 00:30:00+00:00,iran_strike_2025_06_13
+552111,26899,Israel strike on Iran on June 16?,2025-06-16 14:02:23+00:00,2025-06-15 02:30:00+00:00,iran_strike_2025_06_13
+552112,26899,Israel strike on Iran on June 17?,2025-06-17 13:30:07+00:00,2025-06-15 11:00:00+00:00,iran_strike_2025_06_13
+551651,26737,Israel military action against Iran by Friday?,2025-06-13 03:20:09+00:00,2025-06-13 00:00:00+00:00,iran_strike_2025_06_13
+551649,26735,Israel military action against Iran before August?,2025-06-13 04:29:29+00:00,2025-06-13 00:20:00+00:00,iran_strike_2025_06_13
+552110,26899,Israel strike on Iran on June 15?,2025-06-15 10:50:43+00:00,2025-06-13 21:30:00+00:00,iran_strike_2025_06_13
+532742,21903,Israel military action against Iran before July?,2025-06-13 03:24:45+00:00,2025-06-13 00:00:00+00:00,iran_strike_2025_06_13
+552084,26886,Iran strike on Israel by Friday?,2025-06-13 21:51:45+00:00,2025-06-13 18:10:00+00:00,iran_strike_2025_06_13
+552122,26906,Iran ballistic missile strike on Israel by Friday? ,2025-06-14 00:27:45+00:00,2025-06-13 18:20:00+00:00,iran_strike_2025_06_13
+552113,26899,Israel strike on Iran on June 18?,2025-06-18 14:44:18+00:00,2025-06-15 23:00:00+00:00,iran_strike_2025_06_13
+552109,26899,Israel strike on Iran on June 14?,2025-06-14 10:31:14+00:00,2025-06-13 16:40:00+00:00,iran_strike_2025_06_13
+554677,28206,Will Iran strike a U.S. facility by Monday June  30?,2025-06-25 14:17:03+00:00,2025-06-25 10:10:00+00:00,us_strike_2025_06_21
+554697,28213,Will Trump say Netanyahu during his Iran address on June 21?,2025-06-22 04:08:35+00:00,2025-06-22 02:00:00+00:00,us_strike_2025_06_21
+554675,28206,Will Iran strike a U.S. facility by Monday June  23?,2025-06-27 03:01:34+00:00,2025-06-25 10:00:00+00:00,us_strike_2025_06_21
+554012,27850,US military action against Iran by Sunday?,2025-06-22 02:41:50+00:00,2025-06-21 23:50:00+00:00,us_strike_2025_06_21
+554676,28206,Will Iran strike a U.S. facility by Friday June  27?,2025-06-25 11:27:57+00:00,2025-06-25 10:00:00+00:00,us_strike_2025_06_21
+554698,28213,Will Trump say Fordow during his Iran address on June 21?,2025-06-22 04:08:33+00:00,2025-06-22 00:50:00+00:00,us_strike_2025_06_21
+554011,27849,US military action against Iran by Monday?,2025-06-22 03:03:02+00:00,2025-06-21 23:50:00+00:00,us_strike_2025_06_21
+554577,28169,Will Trump announce military action against Iran before July?,2025-06-22 03:23:31+00:00,2025-06-21 23:50:00+00:00,us_strike_2025_06_21
+554010,27846,US military action against Iran by Saturday?,2025-06-22 03:03:02+00:00,2025-06-21 23:50:00+00:00,us_strike_2025_06_21
+555147,28445,"Will Trump say ""Iran / Israel"" 15+ times during his NATO speech?",2025-06-25 16:57:57+00:00,2025-06-25 14:10:00+00:00,us_strike_2025_06_21
+532741,21902,US military action against Iran before July?,2025-06-22 03:03:06+00:00,2025-06-21 23:50:00+00:00,us_strike_2025_06_21
+551650,26736,US military action against Iran before August?,2025-06-22 02:57:38+00:00,2025-06-21 23:50:00+00:00,us_strike_2025_06_21
+1465967,236827,"Will US or Israel strike Iran on March 2, 2026?",2026-03-02 13:31:39+00:00,2026-03-01 00:40:00+00:00,iran_strike_2026_02_28
+1480741,240665,"BNP Paribas Open, Qualification: Thiago Agustin Tirante vs Izyan Ahmad",2026-03-02 21:47:17+00:00,,iran_strike_2026_02_28
+1466420,236943,Will Iran strike UAE in March?,2026-03-05 23:10:27+00:00,2026-03-01 06:50:00+00:00,iran_strike_2026_02_28
+1466747,237006,Will Khamenei tweet again by March 2?,2026-03-01 02:41:03+00:00,2026-02-28 21:40:00+00:00,iran_strike_2026_02_28
+1394143,160126,"Iran strike on Qatar by March 31, 2026?",2026-03-01 14:16:57+00:00,2026-02-28 18:10:00+00:00,iran_strike_2026_02_28
+1288111,192062,Will Israel or the US target an Iranian nuclear facility?,2026-03-04 00:32:53+00:00,2026-03-02 11:50:00+00:00,iran_strike_2026_02_28
+1393676,214691,Odds of Khamenei out by March 31 over 40% in February?,2026-02-28 19:47:57+00:00,2026-02-28 08:00:00+00:00,iran_strike_2026_02_28
+1466425,236943,Will Iran strike Qatar in March?,2026-03-04 01:47:25+00:00,2026-03-01 08:40:00+00:00,iran_strike_2026_02_28
+1466748,237006,Will Khamenei tweet again by March 3?,2026-03-01 02:42:07+00:00,2026-02-28 22:20:00+00:00,iran_strike_2026_02_28
+1466418,236943,Will Iran strike Saudi Arabia in March?,2026-03-03 13:23:55+00:00,2026-03-02 07:10:00+00:00,iran_strike_2026_02_28
+1397814,217058,Odds of Khamenei being out as Supreme Leader by March 31 over 30% in February?,2026-02-28 14:21:09+00:00,2026-02-28 06:40:00+00:00,iran_strike_2026_02_28
+1334173,198546,US downs another Iranian drone by February 28?,2026-03-01 07:56:45+00:00,2026-03-01 05:00:00+00:00,iran_strike_2026_02_28
+1507775,248050,"Will Hegseth or Cooper say ""Iran"" 10+ times during press conference?",2026-03-06 00:58:55+00:00,2026-03-05 22:10:00+00:00,iran_strike_2026_02_28
+1465969,236827,"Will US or Israel strike Iran on March 4, 2026?",2026-03-04 15:37:57+00:00,2026-03-01 12:10:00+00:00,iran_strike_2026_02_28
+1465968,236827,"Will US or Israel strike Iran on March 3, 2026?",2026-03-03 14:42:05+00:00,2026-02-28 17:10:00+00:00,iran_strike_2026_02_28
+1499525,245899,"Will Trump say ""Iran"" during Inter Miami events on Thursday?",2026-03-05 23:58:23+00:00,2026-03-05 21:40:00+00:00,iran_strike_2026_02_28
+1394437,160183,Iran Strike on Israel by December 31?,2026-03-01 03:55:01+00:00,2026-02-28 06:20:00+00:00,iran_strike_2026_02_28
+1466751,237006,Will Khamenei tweet again by March 14?,2026-03-01 01:46:51+00:00,2026-02-28 21:40:00+00:00,iran_strike_2026_02_28
+1483580,235506,"Will Trump say ""Iran"" during Medal of Honor ceremony on March 2?",2026-03-02 19:20:13+00:00,2026-03-02 16:40:00+00:00,iran_strike_2026_02_28
+1394436,160183,Iran Strike on Israel by March 31?,2026-03-01 03:54:59+00:00,2026-02-28 20:20:00+00:00,iran_strike_2026_02_28
+1198451,168115,"Israel strikes Iran by February 28, 2026?",2026-02-28 09:14:55+00:00,2026-02-28 06:20:00+00:00,iran_strike_2026_02_28
+1169205,160183,Iran Strike on Israel by February 28?,2026-02-28 23:52:07+00:00,2026-02-28 20:30:00+00:00,iran_strike_2026_02_28
+1466430,236943,Will Iran strike Oman in March?,2026-03-03 09:01:59+00:00,2026-03-03 07:00:00+00:00,iran_strike_2026_02_28
+1397815,217058,Odds of Khamenei being out as Supreme Leader by March 31 over 50% in February?,2026-02-28 17:36:23+00:00,2026-02-28 13:40:00+00:00,iran_strike_2026_02_28
+1466749,237006,Will Khamenei tweet again by March 4?,2026-03-01 02:42:07+00:00,2026-02-28 21:40:00+00:00,iran_strike_2026_02_28
+1466746,237006,Will Khamenei tweet again by March 1?,2026-03-01 02:41:03+00:00,2026-02-28 21:30:00+00:00,iran_strike_2026_02_28
+1198784,168315,Iran strike on US military by February 28?,2026-03-01 10:41:51+00:00,2026-02-28 08:50:00+00:00,iran_strike_2026_02_28
+1466750,237006,Will Khamenei tweet again by March 7?,2026-03-01 02:43:13+00:00,2026-02-28 21:30:00+00:00,iran_strike_2026_02_28
+1198423,114242,"US strikes Iran by February 28, 2026?",2026-02-28 09:31:17+00:00,2026-02-28 06:50:00+00:00,iran_strike_2026_02_28
+1427709,228033,"Will ""Iran"" be said during the next episode of the All-In Podcast?",2026-02-28 05:11:19+00:00,2026-02-28 01:00:00+00:00,iran_strike_2026_02_28
+1432356,229266,Chile Open: Alejandro Tabilo vs Thiago Agustin Tirante,2026-02-27 05:52:42+00:00,,iran_strike_2026_02_28
+1466416,236943,Will Iran strike Israel in March?,2026-03-01 15:38:43+00:00,2026-02-28 17:30:00+00:00,iran_strike_2026_02_28
+1180303,162818,Khamenei out as Supreme Leader of Iran by February 28?,2026-03-04 01:05:25+00:00,2026-02-28 19:30:00+00:00,iran_strike_2026_02_28
+1334172,198545,Will USD reach 1.7M Iranian rials by February 28?,2026-03-02 02:17:55+00:00,2026-02-28 23:00:00+00:00,iran_strike_2026_02_28
+1273937,189845,"Will the US next strike Iran on February 28, 2026 (ET)?",2026-03-04 18:47:29+00:00,2026-03-03 17:50:00+00:00,iran_strike_2026_02_28
+1460394,235603,"Will Trump say ""Iran"" during meetings with Chancellor Merz?",2026-03-03 19:38:39+00:00,2026-03-03 02:40:00+00:00,iran_strike_2026_02_28
+1465966,236827,"Will US or Israel strike Iran on March 1, 2026?",2026-03-01 11:32:23+00:00,2026-02-28 14:00:00+00:00,iran_strike_2026_02_28
+1465971,236827,"Will US or Israel strike Iran on March 6, 2026?",2026-03-06 15:43:19+00:00,2026-03-01 20:40:00+00:00,iran_strike_2026_02_28
+1437707,230535,"Will Leavitt say ""Iran"" during the next White House Press Briefing?",2026-03-04 23:33:49+00:00,2026-02-28 09:40:00+00:00,iran_strike_2026_02_28
+1465970,236827,"Will US or Israel strike Iran on March 5, 2026?",2026-03-05 12:30:57+00:00,2026-03-01 15:30:00+00:00,iran_strike_2026_02_28
+1279277,160126,"Iran strike on Qatar by February 28, 2026?",2026-03-01 14:16:57+00:00,2026-02-28 19:20:00+00:00,iran_strike_2026_02_28
+1111180,110274,Trump invokes War Powers against Venezuela by January 9?,2026-01-06 18:10:57+00:00,2026-01-06 10:40:00+00:00,maduro_2026_01_03
+1096327,140748,Nicolás Maduro seen in public by January 5?,2026-01-04 03:40:35+00:00,2026-01-03 20:30:00+00:00,maduro_2026_01_03
+1138137,151610,"Will Trump say ""Venezuela"" 7+ times during oil executive meetings on Friday?",2026-01-09 22:42:34+00:00,,maduro_2026_01_03
+965771,110274,Trump invokes War Powers against Venezuela by January 31?,2026-01-06 18:10:57+00:00,2026-01-06 10:40:00+00:00,maduro_2026_01_03
+1096582,140798,"Will Donald Trump say ""hell"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:31:21+00:00,2026-01-03 17:20:00+00:00,maduro_2026_01_03
+1096588,140798,"Will Donald Trump say ""Cuba"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:33:15+00:00,,maduro_2026_01_03
+1129059,149262,"U.S. forces seize another Venezuela-linked oil ship by January 31, 2026?",2026-01-09 17:50:40+00:00,2026-01-09 00:00:00+00:00,maduro_2026_01_03
+1096578,140798,"Will Donald Trump say ""dictator"" at least three times during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 20:03:29+00:00,2026-01-03 17:40:00+00:00,maduro_2026_01_03
+1096590,140798,"Will Donald Trump say ""Russia"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:28:29+00:00,,maduro_2026_01_03
+1096586,140798,"Will Donald Trump say ""Iran"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:31:21+00:00,2026-01-03 16:40:00+00:00,maduro_2026_01_03
+916440,16180,"Maduro out by January 31, 2026?",2026-01-03 12:14:07+00:00,2026-01-03 09:20:00+00:00,maduro_2026_01_03
+1096579,140798,"Will Donald Trump say ""Cilia"" or ""Flores"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 18:56:59+00:00,2026-01-03 17:40:00+00:00,maduro_2026_01_03
+1096589,140798,"Will Donald Trump say ""China"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:29:23+00:00,,maduro_2026_01_03
+1029718,114225,"U.S. forces seize another Venezuela-linked oil ship by January 9, 2026?",2026-01-07 16:48:09+00:00,2026-01-07 12:40:00+00:00,maduro_2026_01_03
+1029717,114225,"U.S. forces seize another Venezuela-linked oil ship by January 16, 2026?",2026-01-07 17:35:13+00:00,2026-01-07 12:40:00+00:00,maduro_2026_01_03
+916438,38884,"US x Venezuela military engagement by January 15, 2026?",2026-01-03 10:30:45+00:00,2026-01-03 06:20:00+00:00,maduro_2026_01_03
+1138138,151610,"Will Trump say ""Maduro"" or ""Dictator"" during oil executive meetings on Friday?",2026-01-09 22:47:24+00:00,2026-01-09 20:10:00+00:00,maduro_2026_01_03
+965255,16180,"Maduro out by February 28, 2026?",2026-01-03 12:22:27+00:00,2026-01-03 09:30:00+00:00,maduro_2026_01_03
+1094682,140343,Maduro in U.S. custody by January 31?,2026-01-07 01:00:51+00:00,2026-01-03 09:20:00+00:00,maduro_2026_01_03
+916439,38884,"US x Venezuela military engagement by January 31, 2026?",2026-01-03 10:31:53+00:00,2026-01-03 06:20:00+00:00,maduro_2026_01_03
+1096581,140798,"Will Donald Trump say ""tariff"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:29:25+00:00,,maduro_2026_01_03
+1129058,149262,"U.S. forces seize another Venezuela-linked oil ship by January 17, 2026?",2026-01-09 17:50:54+00:00,2026-01-09 12:40:00+00:00,maduro_2026_01_03
+1029716,114225,"U.S. forces seize another Venezuela-linked oil ship by January 31, 2026?",2026-01-07 17:36:17+00:00,2026-01-07 12:50:00+00:00,maduro_2026_01_03
+1096573,140798,"Will Donald Trump say ""Maduro"" at least ten times during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:23:27+00:00,2026-01-03 16:50:00+00:00,maduro_2026_01_03
+1129057,149262,"U.S. forces seize another Venezuela-linked oil ship by January 10, 2026?",2026-01-09 16:55:36+00:00,2026-01-09 12:40:00+00:00,maduro_2026_01_03
+1096572,140798,"Will Donald Trump say ""Venezuela"" at least ten times during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:18:15+00:00,2026-01-03 16:40:00+00:00,maduro_2026_01_03
+1096584,140798,"Will Donald Trump say ""oil"" during his Mar-a-Lago press conference on Venezuela on Saturday?",2026-01-03 19:00:03+00:00,2026-01-03 15:50:00+00:00,maduro_2026_01_03
+533861,22220,Will Trump reduce or pause tariffs on the European Union before June?,2025-04-10 17:05:42+00:00,2025-04-09 18:30:00+00:00,tariff_pause_2025_04_09
+533866,22220,Will Trump reduce or pause tariffs on Switzerland before June?,2025-04-10 17:24:50+00:00,2025-04-10 07:40:00+00:00,tariff_pause_2025_04_09
+533867,22220,Will Trump reduce or pause tariffs on South Africa before June?,2025-04-10 18:09:02+00:00,2025-04-09 19:50:00+00:00,tariff_pause_2025_04_09
+534873,22417,Will Trump reduce majority of tariffs in April?,2025-04-10 17:10:42+00:00,2025-04-09 18:00:00+00:00,tariff_pause_2025_04_09
+533858,22220,Will Trump reduce or pause tariffs on Laos before June?,2025-04-10 19:33:35+00:00,2025-04-09 17:30:00+00:00,tariff_pause_2025_04_09
+533864,22220,Will Trump reduce or pause tariffs on India before June?,2025-04-10 17:05:46+00:00,2025-04-09 21:00:00+00:00,tariff_pause_2025_04_09
+533859,22220,Will Trump reduce or pause tariffs on China before June?,2025-04-12 23:09:10+00:00,2025-04-12 16:30:00+00:00,tariff_pause_2025_04_09
+533862,22220,Will Trump reduce or pause tariffs on Japan before June?,2025-04-10 18:08:56+00:00,2025-04-09 17:40:00+00:00,tariff_pause_2025_04_09
+533863,22220,Will Trump reduce or pause tariffs on South Korea before June?,2025-04-10 17:00:24+00:00,2025-04-09 17:40:00+00:00,tariff_pause_2025_04_09
+533860,22220,Will Trump reduce or pause tariffs on Taiwan before June?,2025-04-10 17:19:52+00:00,2025-04-09 17:30:00+00:00,tariff_pause_2025_04_09
+533865,22220,Will Trump reduce or pause tariffs on Indonesia before June?,2025-04-10 17:19:46+00:00,2025-04-10 07:40:00+00:00,tariff_pause_2025_04_09
+535299,22481,Will Trump reduce or pause tariffs on Vietnam in April?,2025-04-10 19:17:46+00:00,2025-04-09 17:40:00+00:00,tariff_pause_2025_04_09
+535311,22481,Will Trump reduce or pause tariffs on China in April?,2025-04-12 20:31:54+00:00,,tariff_pause_2025_04_09
+533857,22220,Will Trump reduce or pause tariffs on Cambodia before June?,2025-04-10 19:33:31+00:00,2025-04-09 18:10:00+00:00,tariff_pause_2025_04_09
+533855,22219,Will Trump reduce majority of tariffs before July?,2025-04-10 20:14:29+00:00,2025-04-09 17:30:00+00:00,tariff_pause_2025_04_09
+533868,22220,Will Trump reduce or pause tariffs on Pakistan before June?,2025-04-10 17:24:46+00:00,2025-04-10 13:50:00+00:00,tariff_pause_2025_04_09
+533856,22220,Will Trump reduce or pause tariffs on Vietnam before June?,2025-04-10 17:10:46+00:00,2025-04-09 17:30:00+00:00,tariff_pause_2025_04_09
+533869,22220,Will Trump reduce or pause tariffs on Bangladesh before June?,2025-04-10 17:15:12+00:00,2025-04-10 01:40:00+00:00,tariff_pause_2025_04_09
+619345,52680,Will Trump agree to a tariff agreement with China in October?,2025-10-30 14:24:51+00:00,2025-10-30 11:10:00+00:00,china_tariff_2025_10_10
+575293,37202,US x China tariff agreement by November 10?,2025-10-30 15:45:57+00:00,2025-10-26 07:30:00+00:00,china_tariff_2025_10_10
+1438600,230791,ZachXBT investigation post over 2M views on day one?,2026-02-26 21:21:56+00:00,2026-02-26 00:10:00+00:00,zachxbt_2026_02_26
+1438602,230791,ZachXBT investigation post over 6M views on day one?,2026-02-26 21:20:50+00:00,2026-02-26 20:50:00+00:00,zachxbt_2026_02_26
+1438606,230791,ZachXBT investigation post over 14M views on day one?,2026-02-26 22:04:10+00:00,2026-02-26 19:40:00+00:00,zachxbt_2026_02_26
+1438604,230791,ZachXBT investigation post over 10M views on day one?,2026-02-26 22:05:06+00:00,2026-02-26 19:50:00+00:00,zachxbt_2026_02_26
+1429866,228581,Will ZachXBT release his investigation on February 26?,2026-02-26 16:26:48+00:00,2026-02-25 02:00:00+00:00,zachxbt_2026_02_26
+1438983,230848,"Will ZachXBT release his investigation on February 26, 8-9am?",2026-02-26 16:31:38+00:00,2026-02-26 13:40:00+00:00,zachxbt_2026_02_26
+1440457,230791,ZachXBT investigation post over 30M views on day one?-,2026-02-26 22:54:52+00:00,2026-02-26 20:00:00+00:00,zachxbt_2026_02_26
+1438605,230791,ZachXBT investigation post over 12M views on day one?,2026-02-26 22:06:06+00:00,2026-02-26 19:50:00+00:00,zachxbt_2026_02_26
+1438601,230791,ZachXBT investigation post over 4M views on day one?,2026-02-26 22:00:10+00:00,2026-02-26 19:50:00+00:00,zachxbt_2026_02_26
+1438603,230791,ZachXBT investigation post over 8M views on day one?,2026-02-26 22:00:10+00:00,2026-02-26 19:40:00+00:00,zachxbt_2026_02_26
+1629850,236943,Will Iran strike Iraq again in March?,2026-03-29 23:19:42+00:00,2026-03-25 19:20:00+00:00,iran_moratorium_2026
+1590328,270195,Córdoba CF vs. CD Mirandés: O/U 1.5,2026-03-27 22:18:51+00:00,,iran_moratorium_2026
+1466432,236943,Will Iran strike Lebanon in March?,2026-03-24 20:11:19+00:00,2026-03-24 17:10:00+00:00,iran_moratorium_2026
+1666764,290928,Set Handicap: Cerundolo (-1.5) vs Tirante (+1.5),2026-03-22 03:42:21+00:00,,iran_moratorium_2026
+1629820,236943,Will Iran strike Jordan again in March?,2026-03-27 15:33:35+00:00,2026-03-27 01:00:00+00:00,iran_moratorium_2026
+1536366,255439,Will CD Mirandés win on 2026-03-22?,2026-03-22 19:30:23+00:00,,iran_moratorium_2026
+1541415,256960,CD Mirandés vs. Real Valladolid CF: O/U 1.5,2026-03-22 20:52:47+00:00,,iran_moratorium_2026
+1541425,256960,CD Mirandés vs. Real Valladolid CF: Both Teams to Score,2026-03-22 20:49:41+00:00,2026-03-22 16:00:00+00:00,iran_moratorium_2026
+1590332,270195,Córdoba CF vs. CD Mirandés: O/U 2.5,2026-03-27 22:59:29+00:00,,iran_moratorium_2026
+1691719,300120,Will 'Arirang' - BTS debut week album sales be less than 800k?,2026-03-28 00:36:05+00:00,2026-03-24 20:20:00+00:00,iran_moratorium_2026
+1747102,315236,"Will Bernie Sanders say ""Iran"" at the rally on Saturday?",2026-03-29 01:14:14+00:00,2026-03-28 21:40:00+00:00,iran_moratorium_2026
+1662297,289844,"Will Trump say ""Iran"" 7+ times during Memphis Roundtable?",2026-03-23 19:39:25+00:00,2026-03-23 16:40:00+00:00,iran_moratorium_2026
+1590335,270195,Córdoba CF vs. CD Mirandés: O/U 3.5,2026-03-27 22:59:33+00:00,,iran_moratorium_2026
+1541419,256960,CD Mirandés vs. Real Valladolid CF: O/U 2.5,2026-03-22 19:15:07+00:00,,iran_moratorium_2026
+1327161,197688,Will 'Arirang' - BTS debut week album sales be less than 3m?,2026-03-28 01:41:19+00:00,2026-03-12 01:00:00+00:00,iran_moratorium_2026
+1584355,268286,Will Córdoba CF vs. CD Mirandés end in a draw?,2026-03-27 23:03:55+00:00,2026-03-27 19:50:00+00:00,iran_moratorium_2026
+1704713,303528,"Will Trump say ""Iran"" during National Agriculture Day events?",2026-03-27 19:55:57+00:00,2026-03-27 16:50:00+00:00,iran_moratorium_2026
+1590340,270195,Córdoba CF vs. CD Mirandés: Both Teams to Score,2026-03-27 22:59:27+00:00,2026-03-27 19:10:00+00:00,iran_moratorium_2026
+1629828,236943,Will Iran strike Saudi Arabia again in March?,2026-03-25 15:37:33+00:00,2026-03-24 06:20:00+00:00,iran_moratorium_2026
+1665983,290928,Miami Open: Francisco Cerundolo vs Thiago Agustin Tirante,2026-03-22 03:39:59+00:00,,iran_moratorium_2026

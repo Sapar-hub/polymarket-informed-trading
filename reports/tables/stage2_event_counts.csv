@@ -1,0 +1,9 @@
+set,cls,events,ge20,ge20_pm1h,clusters,med_pl6
+A,-,5,4,4,1,58.0
+B,core,912,332,507,721,9.5
+B,mention,84,4,10,78,1.0
+B,metric,215,20,35,157,1.0
+B,non_event,183,59,90,130,6.0
+B,price_touch,258,51,117,195,6.0
+B,scheduled,36,22,27,35,39.0
+C,-,58,12,27,53,5.0

@@ -1,0 +1,8 @@
+.venv/
+data/
+literature/*.pdf
+logs/
+__pycache__/
+# raw wallet addresses in sample rows
+docs/schemas.md
+.venv-sample/

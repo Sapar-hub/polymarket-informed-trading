@@ -1,0 +1,10 @@
+event_id,t_first_public_utc,t_official_utc,proxy_utc,proxy_market,proxy_minus_first_min,proxy_minus_official_min
+iran_strike_2025_06_13,2025-06-12 23:30:00+00:00,,2025-06-13 00:00:00+00:00,Israel military action against Iran by Monday?,30.0,
+us_strike_2025_06_21,2025-06-21 23:50:00+00:00,2025-06-22 02:02:00+00:00,2025-06-21 23:50:00+00:00,US military action against Iran by Sunday?,0.0,-132.0
+iran_strike_2026_02_28,2026-02-28 06:15:00+00:00,,2026-02-28 06:20:00+00:00,"Israel strikes Iran by February 28, 2026?",5.0,
+maduro_2026_01_03,2026-01-03 06:00:00+00:00,2026-01-03 09:25:00+00:00,2026-01-03 06:20:00+00:00,"US x Venezuela military engagement by January 15, 2026?",20.0,-185.0
+tariff_pause_2025_04_09,2025-04-09 17:18:00+00:00,2025-04-09 17:18:00+00:00,2025-04-09 17:30:00+00:00,Will Trump reduce majority of tariffs before July?,12.0,12.0
+zachxbt_2026_02_26,,,2026-02-26 13:40:00+00:00,"Will ZachXBT release his investigation on February 26, 8-9am?",,
+china_tariff_2025_10_10,,,,"нет рынка, разрешившегося YES",,
+iran_moratorium_2026,,,,"нет рынка, разрешившегося YES",,
+cbs_interview_2026_03_09,,,,"нет рынка, разрешившегося YES",,

@@ -1,0 +1,10 @@
+status,n_markets,n_rows,n_neg_risk,lt20_wallets
+closed_other_or_cancelled,6358,8900842.0,4228,0
+fifty_fifty,3729,615093.0,0,0
+inconsistent,3,65.0,1,0
+open,4049,8944054.0,2602,0
+resolved_1_0,591210,562829442.0,113621,201646
+resolved_after_sample,9534,6969442.0,5393,0
+IN_UNIVERSE,378614,542897599.0,84071,0
+"(planned end after sample, dropped from v1)",11225,18197134.0,0,0
+"(resolved after sample, added)",275,405771.0,0,0

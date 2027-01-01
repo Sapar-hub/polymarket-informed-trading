@@ -1,0 +1,11 @@
+key,title,authors,year,url,local_file,status
+nechepurenko_ils,ForesightFlow: An Information Leakage Score Framework for Prediction Markets,Maksym Nechepurenko,2026,https://arxiv.org/abs/2605.00493,nechepurenko_ils.pdf,OK
+nechepurenko_ilsdl,Empirical Evaluation of Deadline-Resolved Information Leakage on Documented Polymarket Insider Cases,Maksym Nechepurenko,2026,https://arxiv.org/abs/2605.02286,nechepurenko_ilsdl.pdf,OK
+nechepurenko_lenses,Per-Market Information Leakage and Order-Flow Skill: Two Methodological Lenses on Informed Trading in Decentralized Prediction Markets,Maksym Nechepurenko,2026,https://arxiv.org/abs/2605.02287,nechepurenko_lenses.pdf,OK
+pm_dataset_1,Polymarket-v1 Database,Boka Qin; Rui Yang,2026,https://arxiv.org/abs/2606.04217,pm_dataset_1.pdf,OK
+pm_dataset_2,Unlocking the Forecasting Economy: A Suite of Datasets for the Full-Lifecycle of Prediction Markets,Huaiyu Jia; Luofeng Zhou; Wentao Zhang; Lin William Cong; Siguang Li; Shuo Sun,2026,https://arxiv.org/abs/2604.20421,pm_dataset_2.pdf,OK
+mitts_ofir,From Iran to Taylor Swift: Informed Trading in Prediction Markets,Joshua Mitts; Moran Ofir,2026,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6426778,,NEEDS_MANUAL
+gomez_cram,Prediction Market Accuracy: Crowd Wisdom or Informed Minority?,Roberto Gomez-Cram; Yunhan Guo; Theis Ingerslev Jensen; Howard Kung,2026,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6617059,,NEEDS_MANUAL
+acdc_political,Insider Risks in Polymarket Political Markets,Anti-Corruption Data Collective,2026,https://acdatacollective.org/?p=1495,acdc_political.pdf,OK
+acdc_classifying,Classifying Insider Trading Risk: Analyzing the Longshot Betting Ecosystem on Polymarket,Anti-Corruption Data Collective,2026,https://acdatacollective.org/?p=1677,acdc_classifying.pdf,OK
+acdc_midterms,Gambling on Democracy Briefing 1: The Midterms on Prediction Markets,Anti-Corruption Data Collective,2026,https://acdatacollective.org/?p=1662,acdc_midterms.pdf,OK

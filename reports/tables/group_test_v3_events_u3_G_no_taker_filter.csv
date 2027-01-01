@@ -1,0 +1,333 @@
+category,event_id,question,n_bets,n_wallets,stake,wins,exp_wins,T_max,T_cal,last_close,rank_T_max,pct_T_max,rank_T_cal
+military_geopolitics,114242,"US strikes Iran by January 31, 2026?",701,568,3144605.933777,227,174.76883814795954,691920.222932101,821952.8865504047,2026-02-28 09:39:15+00:00,1,1.0,1
+military_geopolitics,102773,Khamenei out as Supreme Leader of Iran by March 31?,84,84,720410.288765,55,17.63650433635641,434512.1326648893,580720.0811312094,2026-03-04 00:58:01+00:00,2,0.9969879518072289,2
+military_geopolitics,21903,Israel military action against Iran before July?,19,19,124742.898883,19,5.902452787702683,87560.00197215947,98866.35012221811,2025-06-13 03:24:45+00:00,3,0.9939759036144579,4
+military_geopolitics,236840,US x Iran ceasefire by March 2?,81,62,370299.21325000003,26,16.392417599470534,70814.46753278548,106255.84116462695,2026-06-30 00:00:00+00:00,4,0.9909638554216867,3
+military_geopolitics,162818,Khamenei out as Supreme Leader of Iran by February 28?,78,78,295950.08775600005,23,9.645092185185698,44662.754513295986,60396.15575958054,2026-03-04 01:05:25+00:00,5,0.9879518072289156,6
+military_geopolitics,160707,"Russia x Ukraine ceasefire by June 30, 2026?",5,5,45734.987228000005,5,1.0748490241794162,35975.57552108797,44829.570238533444,2026-06-30 00:00:00+00:00,6,0.9849397590361446,7
+military_geopolitics,168115,"Israel strikes Iran by February 28, 2026?",16,16,53577.199378,16,5.475062884421622,34729.85444210149,37027.38934535523,2026-02-28 09:14:55+00:00,7,0.9819277108433735,8
+military_geopolitics,89411,Will Trump meet with Zelenskyy by December 28?,7,7,64154.22444199999,5,2.0598080263120115,34218.74022374809,34357.35415053532,2025-12-28 22:58:33+00:00,8,0.9789156626506024,9
+military_geopolitics,12795,Israel x Hezbollah Ceasefire in 2024?,44,44,88907.111061,32,10.773389430210734,30444.0859263718,33718.82542588426,2024-12-05 00:31:32+00:00,9,0.9759036144578314,10
+military_geopolitics,24906,Israel strike on Iranian nuclear facility before July?,6,6,45127.857243,5,1.5677195932077577,29502.2449417741,32052.783051435123,2025-06-13 05:29:58+00:00,10,0.9728915662650602,11
+us_politics,22987,Will Trump pardon Sam Bankman-Fried in 2025?,13,12,72896.333778,6,3.409038151409651,21237.324917186615,24900.60332203093,2026-01-01 07:24:31+00:00,11,0.9698795180722891,14
+military_geopolitics,17522,Will Russia capture Pokrovsk by December 31?,12,11,39006.274791,10,3.0629783028562656,20274.99492381869,25484.430491678853,2025-08-08 22:07:17+00:00,12,0.9668674698795181,13
+military_geopolitics,71692,Khamenei out as Supreme Leader of Iran by June 30?,11,11,26786.202346,11,3.336032708611696,18762.713218268476,24583.957900679216,2026-03-01 00:02:17+00:00,13,0.963855421686747,15
+military_geopolitics,13143,Israel strike on Iranian nuclear facility in 2024?,10,10,52569.646070999996,3,2.003934589157764,17783.915404803105,21379.536522421804,2024-11-19 00:27:30+00:00,14,0.9608433734939759,16
+us_politics,19629,Elon out of Trump administration before July?,2,2,,2,,,,2025-05-29 05:42:01+00:00,15,,17
+military_geopolitics,95358,"Israel strikes Iran by March 31, 2026?",2,2,,2,,,,2026-02-28 09:14:51+00:00,16,,18
+military_geopolitics,27192,Israel x Iran ceasefire before July? ,17,17,34607.11137500001,2,1.3403081075349617,7569.167514154748,8785.92610701174,2025-07-03 00:42:48+00:00,17,0.9518072289156626,19
+us_politics,26094,Trump x Epstein files made public in 2025?,3,3,8484.305763999999,3,0.6830639352211643,6893.067966694874,7513.060282249651,2025-08-23 00:55:18+00:00,18,0.9487951807228916,20
+military_geopolitics,189845,"Will the US not strike Iran by February 28, 2026?",1,1,,1,,,,2026-02-28 12:00:45+00:00,19,,22
+military_geopolitics,12563,Will Israel invade Syria in 2024?,7,7,18476.177982,4,2.367762261185029,5625.579742449014,6318.791010933294,2024-12-21 00:31:57+00:00,20,0.9427710843373494,21
+military_geopolitics,51165,Israel x Hamas ceasefire by October 10?,5,5,9463.972754,4,1.7659148492150316,5036.340680570185,5128.472969536314,2025-10-09 02:04:40+00:00,21,0.9397590361445783,26
+military_geopolitics,25036,Will Russia capture Kostyantynivka by August 31?,5,5,17506.266364,3,2.098771348083833,4753.048441530751,5752.532990665942,2026-03-31 12:00:00+00:00,22,0.9367469879518072,23
+us_politics,14262,Trump declassifies Epstein list in first 100 days?,3,3,8565.097296,2,0.821648211837348,4216.837084056295,4641.581428801521,2025-02-28 05:24:16+00:00,23,0.9337349397590361,27
+military_geopolitics,51169,Will Hamas release all Israeli hostages by October 31?,6,6,10966.651852,4,1.5622739572190847,3931.4606450603833,5356.3853638244,2025-10-13 10:51:07+00:00,24,0.9307228915662651,25
+military_geopolitics,238099,Will another country strike Iran by March 31?,5,5,37849.972115,2,1.8317568442363177,3044.997509571809,5458.26901041842,2026-03-31 00:00:00+00:00,25,0.927710843373494,24
+military_geopolitics,23806,Israel military action on Yemen before June?,1,1,,1,,,,2025-05-05 20:39:35+00:00,26,,29
+military_geopolitics,39885,Will Russia capture Pokrovsk train station by October 31?,2,2,,2,,,,2025-10-24 17:56:06+00:00,27,,28
+military_geopolitics,27201,Israel announces end of military operations against Iran before July?,1,1,,1,,,,2025-06-24 20:41:29+00:00,28,,30
+military_geopolitics,104366,US strike on Syria by December 31?,1,1,,1,,,,2025-12-20 03:57:08+00:00,29,,33
+military_geopolitics,11913,Will Israel invade Lebanon before November?,5,5,10565.066321,2,0.9669366293340401,1491.0360506723844,1998.814931274199,2024-10-06 00:28:04+00:00,30,0.9126506024096386,31
+us_politics,11578,Biden not drop out by July 26?,1,1,,1,,,,2024-07-21 21:46:32+00:00,31,,32
+military_geopolitics,237015,Will a Gulf State strike Iran by March 7?,3,3,6737.375156,1,1.00763591634691,1262.2611560332193,1484.5573365688078,2026-03-11 07:22:41+00:00,32,0.9066265060240963,35
+us_politics,17823,Will Elon and DOGE cut less than $50b in federal spending in 2025?,1,1,,1,,,,2026-02-20 21:00:28+00:00,33,,37
+military_geopolitics,197085,US strikes Iraq by February 28?,1,1,,1,,,,2026-03-06 01:45:43+00:00,34,,39
+us_politics,11415,Biden drops out in July? ,4,4,9136.941891999999,2,1.1369214899943083,1075.378068314556,1569.8981185462073,2024-07-21 20:45:10+00:00,35,0.8975903614457831,34
+us_politics,17828,Will Elon and DOGE cut more than 200k employees in 2025?,1,1,,1,,,,2026-01-11 18:27:02+00:00,36,,36
+us_politics,16484,"Trump renames Gulf of Mexico to ""Gulf of America"" in 2025? ",1,1,,1,,,,2025-01-21 16:54:09+00:00,37,,40
+military_geopolitics,38357,Israel x Hamas ceasefire by October 31?,1,1,,1,,,,2025-10-09 02:01:34+00:00,38,,38
+military_geopolitics,39879,Will Trump talk to Vladimir Putin in September?,1,1,,1,,,,2025-10-01 06:01:57+00:00,39,,42
+military_geopolitics,43931,Will Russia capture Novopavlivka by November 30?,1,1,,1,,,,2025-11-26 09:15:27+00:00,40,,41
+military_geopolitics,33830,Houthi strike on Israel by August 31?,1,1,,0,,,,2025-08-28 00:27:37+00:00,41,,48
+military_geopolitics,140343,Maduro in U.S. custody by January 31?,2,2,,0,,,,2026-01-07 01:00:51+00:00,42,,50
+military_geopolitics,63758,U.S. anti-cartel strike/operation on foreign soil by December 31?,1,1,,0,,,,2026-01-03 00:31:01+00:00,43,,49
+military_geopolitics,197782,"US x Iran meeting by February 6, 2026?",1,1,,0,,,,2026-02-10 04:34:17+00:00,44,,51
+us_politics,16994,Elon Musk out as Head of DOGE in 2025?,1,1,,0,,,,2025-02-21 01:18:15+00:00,45,,54
+us_politics,41305,Trump out as President by September 30?,1,1,,0,,,,2025-10-01 06:35:01+00:00,46,,71
+military_geopolitics,10804,Israel military action against Iran by end of 2024?,4,4,4960.058843,1,0.9398089782408406,-22.036602909580722,148.94452775691695,2024-10-26 02:32:51+00:00,47,0.8614457831325302,47
+military_geopolitics,28216,Will the US officially declare war on Iran before August?,1,1,,0,,,,2025-08-01 06:13:32+00:00,48,,52
+military_geopolitics,140957,U.S. recognizes Machado as leader of Venezuela by January 31?,1,1,,0,,,,2026-02-01 07:37:46+00:00,49,,74
+military_geopolitics,16791,Russia x Ukraine ceasefire by February 1?,1,1,,0,,,,2025-02-05 03:12:13+00:00,50,,62
+military_geopolitics,20798,Will Benjamin Netanyahu be the first leader out in 2025?,1,1,,0,,,,2025-10-21 18:35:37+00:00,51,,68
+us_politics,80706,Epstein disclosure bill/resolution enacted in 2025?,1,1,,0,,,,2025-11-20 03:53:53+00:00,52,,67
+military_geopolitics,73059,Will Hezbollah disarm by March 31?,1,1,,0,,,,2026-03-31 00:00:00+00:00,53,,82
+military_geopolitics,152068,Odds of Khamenei out as Supreme Leader of Iran by January 31 over 50% by January 16?,1,1,,0,,,,2026-01-17 06:32:06+00:00,54,,107
+military_geopolitics,72352,Will Russia capture all of Kupiansk by December 31?,1,1,,0,,,,2026-01-01 09:15:33+00:00,55,,86
+us_politics,16284,"Will Trump deport 750,000 or more people in 2025?",2,2,,0,,,,2026-03-01 11:51:53+00:00,56,,115
+military_geopolitics,259462,Will Trump talk to Mojtaba Khamenei by March 31?,1,1,,0,,,,2026-03-31 00:00:00+00:00,57,,95
+military_geopolitics,39846,Israel strikes Iran by September 30?,1,1,,0,,,,2025-10-01 06:06:01+00:00,58,,55
+military_geopolitics,23996,Will Israel launch a major ground offensive in Gaza in May?,1,1,,0,,,,2025-05-19 02:31:09+00:00,59,,126
+military_geopolitics,28215,Trump announces end of military operations against Iran before July?,1,1,,0,,,,2025-06-29 01:55:34+00:00,60,,97
+military_geopolitics,14619,Benjamin Netanyahu arrested in 2024? ,1,1,,0,,,,2025-01-01 08:33:02+00:00,61,,89
+military_geopolitics,14910,"Assad out as President of Syria by March 31, 2025?",1,1,,0,,,,2024-12-08 15:52:53+00:00,62,,87
+us_politics,41137,Trump out as President in 2025?,1,1,,0,,,,2026-01-01 07:40:43+00:00,63,,114
+military_geopolitics,36122,Russia x Ukraine ceasefire by August 15?,1,1,,0,,,,2025-08-16 06:03:54+00:00,64,,98
+military_geopolitics,17076,Will Trump sanction Russia before March?,1,1,,0,,,,2025-03-01 13:32:10+00:00,65,,63
+military_geopolitics,28835,Israeli parliament dissolved before August?,1,1,,0,,,,2025-08-01 06:14:26+00:00,66,,104
+military_geopolitics,17857,Ukraine agrees not to join NATO in 2025? ,1,1,,0,,,,2026-01-01 07:45:41+00:00,67,,60
+us_politics,19057,Will Trump meet with iShowSpeed in 2025?,1,1,,0,,,,2026-01-01 07:52:47+00:00,68,,122
+military_geopolitics,242077,Will Israel's Ben Gurion Airport reopen by March 7?,1,1,,0,,,,2026-03-12 00:45:17+00:00,69,,133
+military_geopolitics,28217,Will the US officially declare war on Iran in 2025?,1,1,,0,,,,2026-01-01 09:24:25+00:00,70,,56
+military_geopolitics,38901,Will Russia capture Rodynske by March 31?,1,1,,0,,,,2026-03-22 21:59:19+00:00,71,,57
+military_geopolitics,896616,Will a nuclear weapon detonate by June 30?,1,1,,0,,,,2023-07-01 06:17:32+00:00,72,,135
+military_geopolitics,12922,Israeli forces enter Lebanon before November?,1,1,,0,,,,2024-10-01 00:52:31+00:00,73,,83
+military_geopolitics,26905,Will the U.S. invade Iran in 2025?,1,1,,0,,,,2026-01-01 09:17:37+00:00,74,,61
+military_geopolitics,11804,Israel military action against Iran in August?,1,1,,0,,,,2024-09-01 12:22:53+00:00,75,,109
+military_geopolitics,52187,US strikes Iran by October 31?,1,1,,0,,,,2025-11-01 06:25:08+00:00,76,,111
+military_geopolitics,902205,North Korea nuke by December 31?,1,1,,0,,,,2024-01-01 07:25:17+00:00,77,,144
+military_geopolitics,14578,Will Russia use a nuclear weapon in 2024?,3,3,3651.635532000001,0,0.14349532438335666,-173.4391726246556,-7.604614022498304,2025-01-01 08:12:44+00:00,78,0.7680722891566265,59
+military_geopolitics,23092,Will Putin meet with Zelenskyy before July?,1,1,,0,,,,2025-07-01 08:03:43+00:00,79,,73
+us_politics,212058,Will Pete Hegseth ban Claude by March 31?,1,1,,0,,,,2026-02-28 00:21:35+00:00,80,,136
+military_geopolitics,20825,Russia x Ukraine Ceasefire in March?,1,1,,0,,,,2025-04-01 07:45:52+00:00,81,,110
+military_geopolitics,196814,Will Witkoff meet with Iranian officials by February 28?,1,1,,0,,,,2026-02-06 21:49:37+00:00,82,,103
+military_geopolitics,901312,Will Russia use a nuclear weapon by June 30?,1,1,,0,,,,2023-07-01 06:03:39+00:00,83,,150
+military_geopolitics,16527,Trump takes Panama Canal in 2025?,1,1,,0,,,,2026-01-01 08:34:55+00:00,84,,79
+military_geopolitics,17534,Will Russia capture Siversk before May?,1,1,,0,,,,2025-05-01 08:05:09+00:00,85,,78
+military_geopolitics,20974,Will Suez Canal traffic recover to pre-Houthi levels before July?,1,1,,0,,,,2025-07-08 15:04:19+00:00,86,,70
+military_geopolitics,92593,"Zelenskyy out as Ukraine president by March 31, 2026?",1,1,,0,,,,2026-03-31 00:00:00+00:00,87,,58
+military_geopolitics,17802,U.S. forces in Gaza before July?,1,1,,0,,,,2025-07-01 08:13:19+00:00,88,,72
+military_geopolitics,168315,Iran strike on US military by February 28?,1,1,,0,,,,2026-03-01 10:41:51+00:00,89,,66
+us_politics,17090,Trump eliminates capital gains tax on crypto before June?,1,1,,0,,,,2025-06-01 15:38:21+00:00,90,,140
+military_geopolitics,23807,Israel military action against Iran before June?,2,2,,0,,,,2025-06-01 06:44:11+00:00,91,,120
+us_politics,902265,Will Biden mention aliens by August 31?,1,1,,0,,,,2023-09-01 06:06:41+00:00,92,,159
+military_geopolitics,27551,Will the Iranian regime fall before July?,1,1,,0,,,,2025-07-01 07:23:59+00:00,93,,124
+us_politics,902061,Will Trump be indicted a third time by August 31?,1,1,,0,,,,2023-07-28 04:17:56+00:00,94,,160
+military_geopolitics,159949,Trump-Denmark Greenland deal signed by March 31?,1,1,,0,,,,2026-03-31 00:00:00+00:00,95,,91
+military_geopolitics,30655,Israel strikes Iran before September?,1,1,,0,,,,2025-09-01 06:30:52+00:00,96,,93
+military_geopolitics,17482,Kim Jong Un out as Supreme Leader of North Korea in 2025?,1,1,,0,,,,2026-01-01 08:35:53+00:00,97,,76
+military_geopolitics,902662,US military intervention by Oct 31?,1,1,,0,,,,2023-11-05 00:36:23+00:00,98,,163
+military_geopolitics,20763,Will Ukraine agree to cede territory to Russia in 2025?,1,1,,0,,,,2026-01-01 08:50:47+00:00,99,,88
+military_geopolitics,27119,US recognizes Reza Pahlavi as leader of Iran before August?,1,1,,0,,,,2025-08-01 06:19:36+00:00,100,,69
+us_politics,11797,Will Kamala Harris drop out in August?,3,3,10072.153140000006,0,0.06989639189910077,-268.69787308819394,-246.4175299510527,2024-09-01 06:23:53+00:00,101,0.6987951807228916,162
+military_geopolitics,903047,Ceasefire between Russia and Ukraine by June 30?,1,1,,0,,,,2024-07-01 06:40:27+00:00,102,,170
+military_geopolitics,32416,Israel x Hamas ceasefire by August 15?,1,1,,0,,,,2025-08-16 06:03:04+00:00,103,,134
+us_politics,14193,Trump sentenced to prison in NY case before inauguration?,1,1,,0,,,,2025-01-10 19:42:51+00:00,104,,141
+military_geopolitics,75130,Trump announces new drug boat strike by November 14?,1,1,,0,,,,2025-11-10 15:48:56+00:00,105,,90
+us_politics,17155,Will Trump meet with Xi Jinping in his first 100 days?,1,1,,0,,,,2025-04-30 07:48:17+00:00,106,,169
+us_politics,41133,House passes Epstein disclosure bill/resolution in 2025?,2,2,,0,,,,2025-11-18 22:05:29+00:00,107,,152
+military_geopolitics,140711,Another US strike on Venezuela by January 31?,1,1,,0,,,,2026-02-03 07:51:36+00:00,108,,145
+us_politics,47328,Will courts block Trump's 100k H1b by September 30?,1,1,,0,,,,2025-10-01 06:01:01+00:00,109,,168
+military_geopolitics,135181,Will Saudi Arabia strike Yemen by January 31?,2,2,,0,,,,2026-01-07 02:10:09+00:00,110,,118
+military_geopolitics,902636,Hamas still in power in Gaza by Oct 31?,1,1,,0,,,,2023-11-03 00:34:21+00:00,111,,172
+us_politics,11536,RFK Jr. endorses Trump in August?,5,5,14813.399365000001,1,0.748273610005292,-296.72008601525096,260.35806701822094,2024-08-27 00:28:34+00:00,112,0.6656626506024096,45
+us_politics,64121,Will Zohran Mamdani be the #2 searched person on Google this year?,1,1,,0,,,,2025-12-04 07:48:35+00:00,113,,173
+military_geopolitics,228292,"Will Trump declare war on Iran by February 28, 2026?",1,1,,0,,,,2026-03-01 08:31:47+00:00,114,,178
+military_geopolitics,25413,Will Russia invade a NATO country in 2025?,4,4,5523.678634000001,0,0.22333416811672357,-319.20712751967295,-9.68005336577619,2026-01-01 07:19:27+00:00,115,0.6566265060240963,64
+military_geopolitics,34564,U.S. forces in Gaza in 2025?,1,1,,0,,,,2026-01-01 09:22:27+00:00,116,,77
+military_geopolitics,83978,Maduro in U.S. custody by December 31?,2,2,,0,,,,2026-01-01 09:49:37+00:00,117,,81
+military_geopolitics,14092,Trump ends Gaza war in first 100 days?,1,1,,0,,,,2025-01-18 13:27:57+00:00,118,,182
+military_geopolitics,34736,Israel x Hamas ceasefire by September 30?,3,3,4284.003669000001,0,0.22531036519664271,-342.9663000241574,-100.86649777505136,2025-10-01 06:30:45+00:00,119,0.6445783132530121,128
+military_geopolitics,125436,"U.S. strike on Nigeria by January 31, 2026?",1,1,,0,,,,2026-02-01 09:57:42+00:00,120,,156
+military_geopolitics,89456,"Will China invade Taiwan by March 31, 2026?",6,6,16677.398021000005,0,0.12596931209999745,-350.7370842658104,-40.22646116260009,2026-03-31 00:00:00+00:00,121,0.6385542168674698,96
+military_geopolitics,46844,Will China blockade Taiwan by June 30?,1,1,,0,,,,2026-06-30 00:00:00+00:00,122,,80
+military_geopolitics,26671,Iran strike on Israel in June?,2,2,,0,,,,2025-06-13 20:31:41+00:00,123,,102
+military_geopolitics,36221,"Trump, Putin, and Zelensky meet together by August 31?",1,1,,0,,,,2025-09-01 06:28:56+00:00,124,,138
+us_politics,114272,Will Trump release more Epstein files by December 22?,2,2,,0,,,,2025-12-26 00:26:31+00:00,125,,175
+military_geopolitics,10799,Israel x Hamas ceasefire before September?,1,1,,0,,,,2024-09-01 10:03:08+00:00,126,,148
+military_geopolitics,19062,Will Russia capture Yunakivka before April? ,1,1,,0,,,,2025-04-01 08:06:14+00:00,127,,139
+us_politics,21630,Pete Hegseth out as Secretary of Defense before July?,1,1,,0,,,,2025-07-01 06:13:49+00:00,128,,185
+military_geopolitics,15567,US Government confirms what Mystery Drones are in 2024?,1,1,,0,,,,2025-01-01 08:47:46+00:00,129,,149
+military_geopolitics,57022,Ukraine Tomahawk missile strike by December 31?,1,1,,0,,,,2026-01-01 08:47:49+00:00,130,,105
+military_geopolitics,17523,China x Taiwan military clash by June 30?,2,2,,0,,,,2026-01-01 09:34:35+00:00,131,,75
+military_geopolitics,145917,U.S. strike on Somalia by January 31?,1,1,,0,,,,2026-01-10 10:50:34+00:00,132,,137
+military_geopolitics,191885,"Will Russia capture Havrylivka by April 30, 2026?",1,1,,0,,,,2026-02-28 00:00:00+00:00,133,,53
+military_geopolitics,42958,Russian strike on Poland by September 30?,3,3,4962.9505580000005,0,0.23402488586050804,-434.65653081438415,-175.87401774172918,2025-10-01 06:10:51+00:00,134,0.5993975903614458,147
+us_politics,196167,Will Alexandria Ocasio-Cortez be named in newly released Epstein files by February 28?,3,3,7043.256697999999,0,0.2096077698005756,-438.02113691598106,-389.9354044555941,2026-03-01 11:36:09+00:00,135,0.5963855421686747,189
+military_geopolitics,28812,Israel x Hamas ceasefire by July 15?,1,1,,0,,,,2025-07-16 06:04:33+00:00,136,,198
+military_geopolitics,64761,"Trump meets Xi, Putin, and Kim by December 31?",1,1,,0,,,,2026-01-01 08:45:55+00:00,137,,108
+military_geopolitics,57088,Israel x Hamas Ceasefire Phase II by January 31?,1,1,,0,,,,2026-02-01 08:05:48+00:00,138,,176
+military_geopolitics,237347,Will Iran name a successor to Khamenei by March 2?,1,1,,0,,,,2026-03-03 07:23:09+00:00,139,,200
+military_geopolitics,59799,Israel strikes Gaza by October 17?,1,1,,0,,,,2025-10-18 05:45:42+00:00,140,,113
+military_geopolitics,26898,Will the US officially declare war on Iran before July?,11,11,23310.054357000008,0,0.22417215642845606,-480.5113266669462,-163.27717610639704,2025-07-03 02:27:34+00:00,141,0.5783132530120482,143
+military_geopolitics,19127,Will Ukraine agree to pay back U.S. aid before July?,1,1,,0,,,,2025-03-25 02:34:20+00:00,142,,204
+us_politics,14375,Trump Admin recommends removing fluoride from water by April 29?,1,1,,0,,,,2025-05-01 05:20:07+00:00,143,,184
+military_geopolitics,40870,Will Israel raid Gaza aid flotilla by September 30?,2,2,,0,,,,2025-10-01 06:26:49+00:00,144,,187
+military_geopolitics,73058,Will Russia capture all of Vovchansk by December 31?,1,1,,0,,,,2026-01-01 09:14:41+00:00,145,,125
+military_geopolitics,32567,Zelenskyy out as Ukraine president by October 31?,2,2,,0,,,,2025-11-01 06:21:56+00:00,146,,92
+military_geopolitics,15725,Will Trump acquire Greenland before July?,2,2,,0,,,,2025-07-01 07:44:19+00:00,147,,84
+military_geopolitics,38369,Will Putin meet with Zelenskyy by September 30?,1,1,,0,,,,2025-10-01 06:30:41+00:00,148,,153
+military_geopolitics,62978,Russia x Ukraine ceasefire by November 30?,2,2,,0,,,,2025-12-01 07:19:54+00:00,149,,112
+military_geopolitics,28628,Israel x Iran ceasefire broken by July 11? ,4,4,7050.539983,1,0.9858569858878171,-549.3441061519445,694.0554643608458,2026-02-28 11:32:31+00:00,150,0.5512048192771084,43
+us_politics,234913,Will Trump talk to Xi Jinping in March?,1,1,,0,,,,2026-03-31 00:00:00+00:00,151,,209
+military_geopolitics,193902,Houthi strike on Israel by February 28?,1,1,,0,,,,2026-03-01 12:06:05+00:00,152,,210
+military_geopolitics,107726,"Will China invade Taiwan by June 30, 2026?",6,6,10058.907932999999,0,0.3333306233172634,-563.9838834893146,-23.982700507610794,2026-06-30 00:00:00+00:00,153,0.5421686746987951,85
+us_politics,26468,Trump invokes the Insurrection Act before July?,1,1,,0,,,,2025-07-01 07:19:11+00:00,154,,213
+us_politics,15727,Trump Admin confirms Aliens exist in first 100 days?,4,4,7812.029997999997,0,0.2825835212228323,-571.8661306299524,-316.29719837769375,2025-04-30 08:17:29+00:00,155,0.536144578313253,177
+military_geopolitics,300427,Will Saudi Arabia strike Iran by April 30?,1,1,,0,,,,2026-04-30 00:00:00+00:00,156,,119
+military_geopolitics,16109,Putin out as President of Russia in 2025?,3,3,7661.867898,0,0.21100934266471513,-617.9788553083076,-37.66766781345065,2026-01-01 08:31:01+00:00,157,0.5301204819277109,94
+military_geopolitics,13725,Israel withdraws from Lebanon before December?,1,1,,0,,,,2024-12-01 07:20:39+00:00,158,,201
+military_geopolitics,33656,Will Russia capture Myrnohrad by December 31?,1,1,,0,,,,2025-11-16 05:45:21+00:00,159,,218
+military_geopolitics,217051,U.S. strike on Somalia by February 28?,2,2,,0,,,,2026-02-28 10:41:41+00:00,160,,161
+military_geopolitics,34889,Will Hamas agree to disarm by December 31?,1,1,,0,,,,2026-01-01 11:12:23+00:00,161,,101
+military_geopolitics,38345,Russia x Ukraine ceasefire by October 31?,4,4,11081.518972000003,0,0.2338681161625303,-672.7695906341368,-255.94468412717663,2025-11-01 06:03:24+00:00,162,0.5150602409638554,164
+military_geopolitics,140376,Will María Corina Machado enter Venezuela by March 31?,2,2,,0,,,,2026-01-31 00:00:00+00:00,163,,65
+us_politics,196161,Will Trump admin release any more Epstein related files by February 6?,2,2,,0,,,,2026-02-03 12:18:40+00:00,164,,157
+military_geopolitics,12700,Israeli forces enters Lebanon in September?,3,3,15141.562479000002,0,0.4098429777926571,-698.2785828156414,-405.3837575935216,2024-10-04 00:24:46+00:00,165,0.5060240963855421,193
+military_geopolitics,181516,"Russia x Ukraine ceasefire by February 28, 2026?",4,4,8407.651541999998,0,0.3217715702420869,-704.0754347165722,-80.74115779864715,2026-03-01 09:25:01+00:00,166,0.5030120481927711,121
+military_geopolitics,16475,Will Trump acquire Greenland in 2025?,3,3,4883.479154999999,0,0.45485598082659573,-705.9502368363993,-70.01817886160418,2026-01-01 08:33:49+00:00,167,0.5,116
+us_politics,41132,Will Trump pardon Changpeng Zhao by September 30?,1,1,,0,,,,2025-10-01 06:31:41+00:00,168,,216
+military_geopolitics,140748,Nicolás Maduro seen in public by January 5?,1,1,,0,,,,2026-01-04 03:40:35+00:00,169,,123
+military_geopolitics,255195,Iran leadership change by March 31?,2,1,,0,,,,2026-04-30 00:00:00+00:00,170,,171
+us_politics,151339,ICE shooter charged by March 31?,2,2,,0,,,,2026-01-31 00:00:00+00:00,171,,224
+us_politics,10890,Trump gets more black voters than in 2020?,2,2,,0,,,,2024-11-07 08:10:43+00:00,172,,195
+us_politics,11369,Biden drops out by July 12?,3,3,4534.917478,0,0.492710152047083,-792.3132653849061,-792.3132653849061,2024-07-13 06:02:01+00:00,173,0.4819277108433735,226
+military_geopolitics,26891,Israel military action against Iran in July?,2,2,,0,,,,2025-08-01 06:21:24+00:00,174,,151
+military_geopolitics,16110,Netanyahu out by 2025?,2,2,,0,,,,2026-01-01 07:36:35+00:00,175,,129
+military_geopolitics,39662,Israel x Syria security agreement by March 31?,1,1,,0,,,,2026-01-31 00:00:00+00:00,176,,227
+military_geopolitics,162095,"Israel strikes Iran by January 15, 2026?",1,1,,0,,,,2026-01-16 07:09:34+00:00,177,,228
+military_geopolitics,26901,Strike on Israel's Dimonah nuclear base in June?,2,2,,0,,,,2025-07-01 08:23:41+00:00,178,,197
+military_geopolitics,22032,Israel military action against Iran in April?,1,1,,0,,,,2025-05-01 11:22:25+00:00,179,,181
+military_geopolitics,75585,Will Russia capture all of Myrnohrad by February 28?,2,2,,0,,,,2026-02-06 00:56:05+00:00,180,,222
+military_geopolitics,16817,Will Donald Trump visit Russia in 2025?,1,1,,0,,,,2026-01-01 08:50:47+00:00,181,,131
+military_geopolitics,184549,U.S. strike on Somalia by January 31?,1,1,,0,,,,2026-01-27 00:14:19+00:00,182,,188
+military_geopolitics,108639,Putin out as President of Russia by June 30?,5,5,14870.633174999995,0,0.3731839824751708,-922.7776234386691,-42.281772585389234,2026-06-30 00:00:00+00:00,183,0.45180722891566266,99
+military_geopolitics,28819,Israel strikes Iran before 2026?,3,3,4338.579995,0,0.6888281686026556,-926.9839828118245,-99.12145232346529,2026-01-01 08:54:43+00:00,184,0.44879518072289154,127
+military_geopolitics,143633,US strike on Colombia by January 31?,2,2,,0,,,,2026-02-01 07:57:44+00:00,185,,211
+military_geopolitics,27165,Will Reza Pahlavi enter Iran before September?,3,3,9186.790087000001,0,0.25706893452178264,-982.4028498453553,-73.4342559226917,2025-09-01 06:26:44+00:00,186,0.4427710843373494,117
+military_geopolitics,33876,Will Putin meet with Zelenskyy by August 31?,2,2,,0,,,,2025-09-01 06:07:58+00:00,187,,190
+military_geopolitics,26668,US-Iran nuclear deal before August?,2,2,,0,,,,2025-08-01 06:07:18+00:00,188,,142
+military_geopolitics,34735,Israel x Hamas ceasefire by September 15?,2,2,,0,,,,2025-09-16 06:00:28+00:00,189,,196
+military_geopolitics,91444,Ukraine officially agrees to a US backed ceasefire framework by March 31?,1,1,,0,,,,2026-03-31 00:00:00+00:00,190,,146
+us_politics,84841,Epstein blackmail evidence released by March 31?,2,2,,0,,,,2026-01-31 13:40:04+00:00,191,,231
+us_politics,14039,Will Biden resign in 2024?,2,2,,0,,,,2025-01-01 09:26:32+00:00,192,,208
+military_geopolitics,11752,Maduro out before September?,1,1,,0,,,,2024-09-01 06:09:30+00:00,193,,207
+military_geopolitics,257462,Mojtaba Khamenei seen in public by March 31?,2,2,,0,,,,2026-04-30 00:00:00+00:00,194,,199
+military_geopolitics,160183,Iran Strike on Israel by January 31?,5,5,9911.622908000001,1,0.9414235098832235,-1170.125530692038,348.0446948685443,2026-02-28 23:52:07+00:00,195,0.41566265060240964,44
+military_geopolitics,21257,Israel x Hamas ceasefire before July?,2,2,,1,,,,2025-07-01 06:09:01+00:00,196,,194
+us_politics,19720,Will Trump sell 0 Gold Cards in 2025?,7,6,13230.026971999998,0,0.7196831771483857,-1190.1623257304364,-1038.2239926990517,2026-01-01 09:28:33+00:00,197,0.40963855421686746,232
+military_geopolitics,12999,Israel military response against Iran in October?,3,3,3716.4972259999995,0,1.0686028270428902,-1212.7367886355964,-1119.1977774826787,2024-10-26 01:52:59+00:00,198,0.4066265060240964,237
+military_geopolitics,25815,"Israel and Syria normalize relations by December 31, 2025?",3,3,6303.168493000001,0,0.6134710886974406,-1215.38918848485,-54.45692398590803,2026-01-01 12:16:31+00:00,199,0.4036144578313253,106
+military_geopolitics,36123,Russia x Ukraine ceasefire by August 31?,3,3,11275.854801999998,0,0.3316811940447292,-1245.9088050306145,-482.3285856212339,2025-09-01 06:08:28+00:00,200,0.4006024096385542,203
+us_politics,73968,Trump out as President by March 31?,10,10,32765.494594000014,0,0.37832110755746406,-1253.1896517150706,-758.0900754658362,2026-03-31 00:00:00+00:00,201,0.39759036144578314,225
+military_geopolitics,57057,Israel x Hamas ceasefire cancelled by October 31?,5,5,7376.203031,0,0.8299399774005335,-1253.4855812129395,-922.2724200730854,2025-11-01 06:12:08+00:00,202,0.39457831325301207,230
+military_geopolitics,22806,US-Iran nuclear deal before July?,3,3,7111.470835999999,0,0.507130359315858,-1267.7279828574528,-623.240856400099,2025-07-01 06:04:13+00:00,203,0.39156626506024095,217
+military_geopolitics,29015,Another US military action against Iran before 2026?,1,1,,0,,,,2026-01-01 08:53:47+00:00,204,,130
+military_geopolitics,117601,Greece x Turkey military engagement by June 30?,2,2,,0,,,,2026-06-30 00:00:00+00:00,205,,100
+military_geopolitics,16860,Zelenskyy out as Ukraine president before July?,4,4,7539.669595000001,0,0.8163724775879898,-1445.3552081314842,-208.3469089603798,2025-07-01 08:54:11+00:00,206,0.3825301204819277,155
+military_geopolitics,18396,Will Russia capture Kupiansk by August 31?,3,3,3600.1799899999996,0,1.1187419005346015,-1453.5151474331733,-1043.768833055189,2025-10-29 17:48:05+00:00,207,0.3795180722891566,233
+military_geopolitics,236943,Will Iran strike Turkey in March?,3,3,5225.753986,0,0.9627594150276904,-1454.0534747007218,-1454.0534747007218,2026-03-07 00:00:00+00:00,208,0.37650602409638556,245
+military_geopolitics,39845,Israel strikes Iran by October 31?,3,3,8383.779048,0,0.5127488116435647,-1497.0076153953132,-208.16917240730686,2025-11-01 06:29:14+00:00,209,0.37349397590361444,154
+military_geopolitics,16180,Maduro out in 2025?,116,109,704290.935359,10,17.22076606124681,-1498.0879846079833,71936.73854744912,2026-01-03 12:22:27+00:00,210,0.3704819277108434,5
+us_politics,22819,Will Trump's approval rating hit 40% in 2025?,3,3,6236.411902000001,0,0.6197617116494775,-1517.8834264256627,-1082.2147195914608,2026-01-01 20:32:31+00:00,211,0.3674698795180723,235
+military_geopolitics,31382,Another Israel strike on Yemen in July?,2,2,,0,,,,2025-07-21 10:14:15+00:00,212,,242
+military_geopolitics,22011,US military action against Iran in April?,3,3,20417.520787999998,0,0.21461202819815745,-1535.838024187847,-486.73955157320376,2025-05-01 08:15:25+00:00,213,0.3614457831325301,205
+military_geopolitics,242425,"Houthi strike on Israel by March 15, 2026?",4,4,5526.532376,0,1.1279961205446245,-1548.8702955095791,-1248.0010157174606,2026-03-31 00:00:00+00:00,214,0.35843373493975905,240
+military_geopolitics,13001,Another Iran strike on Israel in October?,5,5,12083.037611999996,0,0.673569753511339,-1593.0750036457246,-1456.8504462275066,2024-11-01 06:30:07+00:00,215,0.35542168674698793,246
+military_geopolitics,17105,Will Iran close the Strait of Hormuz in 2025?,4,4,6831.199945,0,1.0318804252224238,-1623.908163066068,-256.83157316900895,2026-01-01 08:40:57+00:00,216,0.35240963855421686,165
+us_politics,12034,Trump fires campaign manager in August? ,1,1,,0,,,,2024-09-01 06:23:57+00:00,217,,252
+military_geopolitics,14978,Will Russia pull out of Syria before April 2025?,2,2,,0,,,,2025-04-01 11:03:33+00:00,218,,174
+military_geopolitics,13793,Another Israeli military action against Iran in 2024?,1,1,,0,,,,2025-01-01 09:42:04+00:00,219,,183
+military_geopolitics,48930,NATO x Russia military clash in 2025?,3,3,10532.844716,0,0.4932039432157909,-1708.3546693370313,-121.1142073066843,2026-01-01 08:46:51+00:00,220,0.34036144578313254,132
+us_politics,166713,Will Trump admin release any more Epstein related files by January 24?,4,4,5554.8476949999995,0,1.3174128566478445,-1715.5309160278048,-1636.1679697474863,2026-01-30 18:10:56+00:00,221,0.3373493975903614,255
+military_geopolitics,36109, Will Trump meet with Putin by August 15?,6,6,18103.945052,0,0.6429481482071149,-1762.3721410399664,-502.1224925040101,2025-08-15 21:16:22+00:00,222,0.33433734939759036,206
+military_geopolitics,17405,Israel and Saudi Arabia normalize relations in 2025?,5,5,7066.5723849999995,0,1.2425333591450796,-1769.5033005956263,-259.55083991114554,2026-01-01 08:35:55+00:00,223,0.3313253012048193,166
+us_politics,16817,Will Donald Trump visit China in 2025?,1,1,,0,,,,2026-01-01 08:29:59+00:00,224,,241
+military_geopolitics,160188,"Israel strikes Iran by January 23, 2026?",4,4,16217.060752999998,0,0.37243792800276254,-1808.2978640194788,-1615.598993457202,2026-01-26 07:15:42+00:00,225,0.3253012048192771,253
+military_geopolitics,13936,Iran strike on Israel by Nov 8?,4,4,7145.469791999999,0,0.9218064264493961,-1905.3121884623731,-1905.3121884623731,2024-11-09 07:12:08+00:00,226,0.32228915662650603,261
+military_geopolitics,13160,Will Russia capture Kurakhove before December?,7,7,11018.539055,1,2.2025457205568686,-2015.5444493184878,-1418.0080871962923,2024-12-01 07:25:19+00:00,227,0.3192771084337349,244
+us_politics,46859,Will Trump visit China by May 31?,10,9,50672.898246,3,2.218090627594221,-2030.117121934618,-604.0420007683234,2026-04-30 00:00:00+00:00,228,0.31626506024096385,215
+us_politics,11565,Biden resigns from presidency by August 31?,3,3,7439.067659,0,0.8511954020413186,-2113.947329510744,-2113.947329510744,2024-09-01 06:04:59+00:00,229,0.3132530120481928,265
+military_geopolitics,903256,Will China invade Taiwan in 2024?,6,6,25938.760824999994,0,0.566805088435019,-2180.9463353142114,-1489.2602242949094,2025-01-01 07:47:28+00:00,230,0.3102409638554217,248
+military_geopolitics,236992,Trump announces end of military operations against Iran by March 31st?,8,8,15586.455392,3,3.7308636692700334,-2247.2198424022545,-1915.361628844384,2026-06-30 23:55:00+00:00,231,0.3072289156626506,262
+military_geopolitics,37158,Will Russia capture Siversk by December 31?,2,2,,0,,,,2025-12-19 05:42:41+00:00,232,,269
+military_geopolitics,42364,US forces in Venezuela by September 30?,6,6,18402.178617,0,0.7648838951642388,-2272.211325801963,-688.2731160451581,2026-01-01 09:08:39+00:00,233,0.30120481927710846,223
+us_politics,61075,Will the Government shutdown end by November 15?,7,7,21095.770274,0,0.8010761840350182,-2343.7886241348615,-1807.6794824778708,2025-11-13 13:45:50+00:00,234,0.29819277108433734,258
+military_geopolitics,164294,U.S. strike on Somalia by January 31?,4,4,7577.534702000001,0,1.2481317794501607,-2375.303217171757,-1744.0372228551018,2026-01-23 20:51:16+00:00,235,0.29518072289156627,257
+military_geopolitics,17501,Iran Nuke in 2025?,5,5,13965.999992,0,0.9128939213922764,-2398.303653283847,-215.25542238318587,2026-01-01 08:38:49+00:00,236,0.2921686746987952,158
+military_geopolitics,73096,Will Iran close the Strait of Hormuz by June 30?,2,2,,0,,,,2026-03-14 00:35:41+00:00,237,,272
+military_geopolitics,16181,Israel withdraws from Gaza in 2025?,1,1,,0,,,,2026-01-01 08:32:03+00:00,238,,179
+us_politics,26009,Will Elon Musk unfollow Donald Trump before July?,2,2,,0,,,,2025-07-01 06:04:13+00:00,239,,270
+military_geopolitics,23333,Will India invade Pakistan before July?,3,3,10826.356795,0,0.706888466771155,-2569.69757440842,-394.1876152498779,2025-07-01 06:04:21+00:00,240,0.28012048192771083,191
+military_geopolitics,12973,Khamenei out as Supreme Leader of Iran in 2024?,2,2,,0,,,,2025-01-01 08:22:42+00:00,241,,247
+military_geopolitics,79223,Will Israel launch a major ground offensive in Lebanon by March 31?,10,10,15097.627905000003,0,1.8518296659531255,-2668.889483020527,-2661.351738161464,2026-03-26 00:34:43+00:00,242,0.2740963855421687,275
+military_geopolitics,13792,Another Iran strike on Israel in 2024?,2,2,,0,,,,2025-01-01 07:37:34+00:00,243,,202
+military_geopolitics,16783,Israel announces ceasefire by January 16?,2,2,,0,,,,2025-01-20 00:28:42+00:00,244,,263
+military_geopolitics,215193,Will the U.S. invade Iran by March 31?,7,7,16660.66998,0,1.252482005682988,-2829.100478347904,-1399.1704719820261,2026-03-31 00:00:00+00:00,245,0.26506024096385544,243
+military_geopolitics,38010,Will Trump meet with Putin by October 31?,9,9,21825.626032,1,1.8623361068705977,-2904.123761650784,-264.5991958507163,2026-01-01 09:46:31+00:00,246,0.2620481927710843,167
+us_politics,19630,Elon out of Trump administration in 2025?,1,1,,0,,,,2025-05-29 07:16:57+00:00,247,,277
+military_geopolitics,19059,Israel x Hamas ceasefire cancelled before April?,1,1,,0,,,,2025-03-18 03:28:53+00:00,248,,280
+military_geopolitics,20315,Sea/Air ceasefire in Ukraine before May? ,1,1,,0,,,,2025-03-25 19:13:38+00:00,249,,266
+military_geopolitics,159840,"Will the US not strike Iran by January 31, 2026?",5,5,17078.078679,0,1.0760771332621344,-3102.9126609182254,-1686.9207530303424,2026-02-03 08:32:26+00:00,250,0.25,256
+military_geopolitics,13944,Iran strike on Israel before December?,3,3,25601.933499999996,0,0.5341242773878744,-3140.122022624095,-1204.6735366795622,2024-12-01 07:25:13+00:00,251,0.2469879518072289,239
+military_geopolitics,27203,Iran x Israel conflict ends before July?,5,5,13299.715157,1,1.8228378723098917,-3143.900930947747,-2950.8111559064923,2025-07-08 20:24:43+00:00,252,0.24397590361445784,279
+us_politics,21683,Will Robert F. Kennedy Jr. leave the Trump administration in 2025?,3,3,13038.245699000001,0,0.5776642823945772,-3202.25692796428,-2688.3787557160845,2026-01-01 08:30:01+00:00,253,0.24096385542168675,276
+military_geopolitics,11901,Israel x Hamas ceasefire in 2024?,1,1,,0,,,,2025-01-01 07:12:08+00:00,254,,250
+military_geopolitics,27199,Will Iran close the Strait of Hormuz before July?,8,8,20099.098011,0,1.1840862293516623,-3443.064110462171,-1834.3058083511844,2025-07-01 08:54:05+00:00,255,0.23493975903614459,260
+us_politics,19807,Will 0 justices on South Korea's Constitutional Court vote for Yoon's impeachment before May?,11,10,23275.286811000005,0,1.616390034700169,-3485.4228028003085,-3338.5196821687846,2025-04-04 06:37:41+00:00,256,0.2319277108433735,286
+military_geopolitics,148352,Will Venezuela give the US oil by January 31?,3,3,13552.122583000004,0,0.7567811605871917,-3517.468148073509,-1179.6744509371554,2026-01-11 11:26:52+00:00,257,0.2289156626506024,238
+us_politics,10995,Biden drops out by July 4? ,9,9,31623.379521000003,0,1.217268675611997,-3540.467317248441,-3535.7191166469033,2024-07-05 06:02:55+00:00,258,0.22590361445783133,287
+us_politics,5846,"Will Donald J. Trump be indicted by March 31, 2023?",8,8,22985.514027,1,1.722426590899551,-3638.2512911376616,-3638.2512911376616,2023-04-03 01:30:11+00:00,259,0.22289156626506024,288
+military_geopolitics,33647,"Will Russia capture Lyman by March 31, 2026?",3,3,14352.538531000002,0,0.785057116933168,-3668.070150998842,-400.93163860231584,2026-01-01 09:13:35+00:00,260,0.21987951807228914,192
+military_geopolitics,26736,US military action against Iran before August?,3,3,11461.083144,0,0.9071514949514954,-3679.887531475617,-1051.1279205760247,2025-06-22 02:57:38+00:00,261,0.21686746987951808,234
+military_geopolitics,17858,"Ukraine recognizes Russian sovereignty over its territory by December 31, 2025?",7,7,15182.875924999998,0,1.7426218194709002,-3882.0495781883833,-683.3376517865689,2026-01-01 09:46:29+00:00,262,0.21385542168674698,221
+us_politics,16548,US government shutdown in 2025?,4,4,19017.019644,0,0.8507670123883806,-3882.2344476973158,-3248.7146375771754,2025-10-01 06:35:55+00:00,263,0.21084337349397592,283
+military_geopolitics,12603,Russia x Ukraine Ceasefire in 2024?,10,10,38504.515734,0,1.0117013988269679,-3990.3776239149347,-2096.2112709805288,2025-01-01 08:23:08+00:00,264,0.20783132530120482,264
+us_politics,22981,Trump declassifies UFO files in 2025?,29,29,80249.03958400001,0,1.8072411473904404,-4002.5713582474273,-2476.1440526234546,2025-12-10 00:27:58+00:00,265,0.20481927710843373,274
+military_geopolitics,139507,Will Reza Pahlavi enter Iran by June 30?,9,9,30936.381104,0,1.1000943813039104,-4111.017662146267,-657.8365777242476,2026-06-30 00:00:00+00:00,266,0.20180722891566266,219
+military_geopolitics,26741,Major cyberattack on Iran in June?,14,14,30980.022485999994,0,1.2618501521065948,-4204.15277343671,-2392.281354550443,2025-06-25 00:52:27+00:00,267,0.19879518072289157,271
+military_geopolitics,22805,Russia x Ukraine ceasefire before October?,10,10,31338.01943,0,1.61650103822268,-4272.602432602448,-325.5092071979944,2025-10-01 06:30:47+00:00,268,0.19578313253012047,180
+military_geopolitics,34865,Israel strikes Yemen by August 15?,1,1,,0,,,,2025-08-16 06:03:54+00:00,269,,267
+military_geopolitics,144281,Will Khamenei leave Iran by Jan 31?,17,16,31306.115348,0,2.553723358348738,-4490.689169564306,-1616.989567205901,2026-03-01 08:15:15+00:00,270,0.1897590361445783,254
+military_geopolitics,10798,Will Israel invade Lebanon before September?,4,4,16227.907313,0,1.1320276232451232,-4686.467486065721,-3085.9168959206186,2024-09-01 06:20:31+00:00,271,0.18674698795180722,281
+us_politics,16489,Will Trump be impeached in 2025?,3,3,46437.417297,0,0.23045710249421153,-4923.619645281254,-2446.074897493042,2026-01-01 08:32:55+00:00,272,0.18373493975903615,273
+us_politics,84575,Epstein client list released in 2025?,3,3,27028.346726999996,0,0.5240597429957297,-5007.28037151163,-3648.163127375181,2026-06-30 00:00:00+00:00,273,0.18072289156626506,289
+military_geopolitics,901995,Will Ukraine sever the land bridge between Crimea and Russia before Nov 1?,1,1,,0,,,,2023-11-01 06:35:41+00:00,274,,297
+military_geopolitics,14188,Trump ends Ukraine war before inauguration?,8,8,64576.018253999995,0,0.7067229811608242,-5531.720354048688,-358.74387491473044,2025-01-20 07:02:26+00:00,275,0.1746987951807229,186
+military_geopolitics,24819,Will Putin meet with Zelenskyy in 2025?,4,4,26228.274226999987,0,0.8735687148908499,-5539.844021105684,-574.3765058486766,2026-01-01 08:42:47+00:00,276,0.1716867469879518,214
+military_geopolitics,34753,Will Trump meet with Vladimir Putin in August?,2,2,,0,,,,2025-08-15 21:16:00+00:00,277,,300
+us_politics,14151,Trump ends taxes on tips in first 100 days?,8,8,28044.526421,0,1.7670440295681429,-6019.356103579016,-4116.758430547149,2025-04-30 08:17:23+00:00,278,0.16566265060240964,293
+military_geopolitics,211821,"Will France, UK, or Germany strike Iran by March 31?",9,9,21371.3092,0,2.5364547299720273,-6414.993726520681,-3904.596663159658,2026-03-31 00:00:00+00:00,279,0.16265060240963855,291
+military_geopolitics,13483,Will Russia recapture Sudzha before December?,17,17,25095.778196,0,4.7465533659007955,-7021.874573097995,-5446.774552194421,2024-12-01 07:04:41+00:00,280,0.15963855421686746,298
+us_politics,261273,Trump out as President by June 30?,3,3,80387.96897799999,0,0.23591061101177085,-7206.061304914441,-4021.7947064932837,2026-06-30 00:00:00+00:00,281,0.1566265060240964,292
+us_politics,31406,Will Donald Trump win the Nobel Peace Prize in 2025?,25,25,82002.29077000002,0,2.1645392352867243,-7380.620147418129,-5893.423317446349,2025-10-10 12:10:18+00:00,282,0.1536144578313253,299
+military_geopolitics,17413,Will China invade Taiwan in 2025?,14,14,81707.885495,0,1.4728939898967452,-7431.573119490673,-558.308429823552,2026-01-01 08:24:49+00:00,283,0.15060240963855423,212
+military_geopolitics,42365,"Will the U.S. invade Venezuela by December 31, 2025?",19,18,49397.776469000004,0,2.3939020343418433,-7448.239566986338,-3261.382497305544,2026-03-31 00:00:00+00:00,284,0.14759036144578314,284
+military_geopolitics,23461,Russia x Ukraine ceasefire before June?,12,12,66149.814629,0,1.3475084603217233,-7490.190013967998,-2926.8349592430654,2025-06-01 07:20:27+00:00,285,0.14457831325301204,278
+military_geopolitics,903289,Will a nuclear weapon detonate in 2024?,11,11,77927.210793,0,1.092434429404417,-7972.569407134434,-3338.0807081405846,2025-01-01 07:52:32+00:00,286,0.14156626506024098,285
+military_geopolitics,14977,Will Russia abandon Syrian naval base before April?,2,2,,0,,,,2025-04-01 10:38:29+00:00,287,,251
+military_geopolitics,27546,Will the Iranian regime fall in 2025?,14,14,56916.699435,0,2.6401033551807638,-8129.869662977484,-1095.770574662301,2026-01-01 09:24:27+00:00,288,0.1355421686746988,236
+us_politics,15064,South Korean President impeached in 2024?,20,20,57631.822454,2,4.862278251052873,-8149.675098640911,-6906.687008053517,2024-12-14 10:19:10+00:00,289,0.13253012048192772,302
+military_geopolitics,13431,Israel military action against Iraq before November?,21,21,79610.67422500004,0,0.5947114201986577,-8187.236521580819,-4985.270976375048,2024-10-30 00:25:09+00:00,290,0.12951807228915663,294
+us_politics,11321,Will Biden announce resignation by July 31?,25,25,83408.800259,0,2.437309122589333,-8246.537609605186,-7984.363541650883,2024-08-01 06:08:40+00:00,291,0.12650602409638553,303
+military_geopolitics,90414,"Russia x Ukraine ceasefire by January 31, 2026?",22,22,140252.93054900004,0,1.2646184628369055,-8283.31130005718,-1501.7166129389052,2026-02-01 07:27:48+00:00,292,0.12349397590361445,249
+military_geopolitics,16106,Nuclear weapon detonation in 2025?,8,8,44944.082087999996,0,1.4078845900095083,-8318.781424558103,-914.4044173251374,2026-01-01 07:16:23+00:00,293,0.12048192771084337,229
+military_geopolitics,15713,Will Putin meet with Trump in first 100 days?,4,4,38977.851886000004,2,1.3886611554484007,-8449.155048944878,229.24349961733787,2025-04-30 07:58:21+00:00,294,0.11746987951807229,46
+military_geopolitics,19122,Will Trump visit Russia before July?,1,1,,0,,,,2025-07-01 06:23:27+00:00,295,,259
+us_politics,18427,Will Trump end Consumer Financial Protection Bureau in first 100 days?,1,1,,0,,,,2025-04-30 07:53:35+00:00,296,,301
+military_geopolitics,147449,"Israel strikes Iran by January 16, 2026?",11,11,36530.485764000005,0,3.065096945886672,-9218.046010274682,-8476.7543397083,2026-01-17 07:50:40+00:00,297,0.10843373493975904,304
+military_geopolitics,17740,Ukraine agrees to Trump mineral deal before April?,11,11,25588.865264,1,5.225411702507721,-9408.138557038445,-9408.138557038445,2025-03-25 00:21:27+00:00,298,0.10542168674698796,306
+military_geopolitics,12681,Will Israel invade Lebanon in September?,7,7,50117.89447199999,1,1.695342271512416,-10277.95646464539,-10170.793634510746,2024-10-08 00:25:08+00:00,299,0.10240963855421686,307
+military_geopolitics,45221,Trump strikes another drug boat by Sep 30?,2,2,,0,,,,2025-10-05 01:22:42+00:00,300,,309
+military_geopolitics,238094,Will UAE strike Iran by March 31?,16,12,52353.082049,1,3.5845054354816206,-10932.758481301818,-662.8336477236429,,301,0.0963855421686747,220
+us_politics,13940,Trump declassifies JFK files in first 100 days?,4,4,37402.456604000006,0,1.2082920954134198,-12525.827171111943,-11188.75745590532,2025-03-19 02:00:19+00:00,302,0.09337349397590361,311
+military_geopolitics,27821,Khamenei out as Supreme Leader of Iran by July 31?,5,5,54474.21046100001,0,0.8913340652074979,-12649.88475315281,-2177.910024959994,2025-08-01 06:04:10+00:00,303,0.09036144578313253,268
+military_geopolitics,267102,Kharg Island no longer under Iranian control by March 31?,15,13,85439.25961699999,0,2.5605014106103625,-12801.0652480393,-5322.513629261041,2026-04-30 23:55:00+00:00,304,0.08734939759036145,296
+military_geopolitics,144302,Will the Iranian regime fall by January 31?,38,38,142443.188617,0,4.34109713792136,-16548.23687319531,-9027.252814934638,2026-02-01 07:37:44+00:00,305,0.08433734939759036,305
+military_geopolitics,27193,Fordow nuclear facility destroyed before July?,20,20,81006.279706,1,3.8553009828342404,-17884.717319976007,-16777.53118980534,2025-07-01 00:27:32+00:00,306,0.08132530120481928,318
+military_geopolitics,15915,Israel x Hamas ceasefire by January 31?,8,8,75849.88944599997,0,0.8314038367337142,-18189.502152634548,-13581.538685191596,2025-01-18 02:45:51+00:00,307,0.0783132530120482,312
+us_politics,84898,Will Trump release the Epstein files by December 31?,55,53,204437.71641400002,0,6.681606374878513,-19745.299146388603,-15847.910023668492,2025-12-24 00:37:17+00:00,308,0.07530120481927711,317
+us_politics,59297,Will Donald Trump be the #1 searched person on Google this year?,29,29,146995.77582799998,0,4.295405227431941,-21436.34513743605,-16965.27600268607,2025-12-04 07:31:49+00:00,309,0.07228915662650602,319
+us_politics,16177,Will Donald Trump win Nobel Peace Prize in 2025?,65,65,232036.78099,0,5.69518177206281,-21954.925860606625,-14070.17071691173,2025-10-10 11:03:16+00:00,310,0.06927710843373494,314
+us_politics,41136,US government shutdown by October 1?,34,34,141477.675044,0,5.7370019298133235,-23953.63237784445,-15352.027469513569,2025-10-01 06:31:43+00:00,311,0.06626506024096386,315
+military_geopolitics,236884,Iran x Israel/US conflict ends by March 15?,11,9,44750.39089,0,4.6101542146316365,-24720.363894830138,-24190.085040273923,2026-06-30 00:00:00+00:00,312,0.06325301204819277,322
+military_geopolitics,26470,Israel x Hamas ceasefire before August?,1,1,,0,,,,2025-08-01 06:11:24+00:00,313,,316
+military_geopolitics,15036,Khamenei out as Supreme Leader of Iran by June 30?,35,35,143866.718065,0,6.376186755943683,-27353.230594582332,-13775.861065960595,2025-07-01 07:59:05+00:00,314,0.0572289156626506,313
+us_politics,33495,Will Trump meet with Xi Jinping by October 31?,28,28,120105.90964599997,0,4.607086362289629,-27368.04202979011,-24968.956955800517,2025-10-30 05:39:11+00:00,315,0.05421686746987952,323
+military_geopolitics,34051,Netanyahu out by March 31?,86,78,617936.6126970005,0,4.747676621148326,-29743.349803751913,-11148.185275094094,2026-06-30 00:00:00+00:00,316,0.05120481927710843,310
+military_geopolitics,16105,Khamenei out as Supreme Leader of Iran in 2025?,6,6,192900.49102,0,1.2203230306474415,-31147.87830841789,-3215.18939647249,2026-01-01 07:16:21+00:00,317,0.04819277108433735,282
+military_geopolitics,31759,"Russia x Ukraine ceasefire by March 31, 2026?",50,50,204136.012093,0,9.282345061235844,-34219.61788147545,-3708.181343981147,2026-03-31 00:00:00+00:00,318,0.045180722891566265,290
+military_geopolitics,21902,US military action against Iran before July?,30,30,225437.880871,11,9.669232091359639,-39076.56701476309,-10246.52376744767,2025-06-22 03:03:06+00:00,319,0.04216867469879518,308
+us_politics,14178,Will Trump pardon Ross Ulbricht in his first 100 days?,34,33,173400.352479,0,8.036737818577041,-47221.75602881658,-41841.76757534968,2025-04-30 08:12:43+00:00,320,0.0391566265060241,328
+military_geopolitics,25044,Will Zelenskyy wear a suit before July?,172,172,1255091.9611660005,0,7.295524651070093,-52256.796453086135,-34509.080325238196,2025-07-09 00:30:39+00:00,321,0.03614457831325301,325
+us_politics,14199,Will Trump create Bitcoin reserve in first 100 days?,33,33,220405.50183000002,0,8.01815859205588,-54582.30414029241,-40368.033962401416,2025-04-30 06:00:51+00:00,322,0.03313253012048193,327
+military_geopolitics,16108,Russia x Ukraine ceasefire in 2025?,100,100,653600.005284,4,16.008602805142367,-55265.68701250211,28442.075878360767,2026-01-01 07:18:23+00:00,323,0.030120481927710843,12
+military_geopolitics,108633,Will the Iranian regime fall by March 31?,82,82,616026.4665480001,0,13.203972034163588,-69582.16015736964,-20780.313021946215,2026-03-31 00:00:00+00:00,324,0.02710843373493976,321
+military_geopolitics,248032,Will the Iranian regime fall by April 30?,18,18,516960.9182470001,0,2.7106949324223972,-76173.70923422345,-5038.714406440332,2026-04-30 00:00:00+00:00,325,0.024096385542168676,295
+military_geopolitics,17088,Russia x Ukraine ceasefire before July?,17,17,261588.16010299997,0,3.9961513996269478,-80539.84542840981,-18514.61437960482,2025-07-01 08:18:21+00:00,326,0.02108433734939759,320
+military_geopolitics,38884,US x Venezuela military engagement by October 31?,69,59,442632.30809799995,4,12.912500852657006,-81430.12454788008,-30423.55768829164,2026-01-05 00:33:37+00:00,327,0.018072289156626505,324
+military_geopolitics,117606,"Israel strikes Iran by January 31, 2026?",99,99,374592.764654,0,25.344941398220328,-98476.89913478158,-62741.181337977825,2026-02-01 12:04:54+00:00,328,0.015060240963855422,329
+military_geopolitics,158299,US forces enter Iran by January 31?,106,103,465715.786385,0,23.964939899542077,-111211.08457910102,-77896.58005861651,2026-04-30 00:00:00+00:00,329,0.012048192771084338,331
+military_geopolitics,143573,Khamenei out as Supreme Leader of Iran by January 31?,195,195,960569.9693029999,0,32.60400893379136,-162850.87101775417,-95521.39992923937,2026-02-01 07:27:52+00:00,330,0.009036144578313253,332
+military_geopolitics,108634,Will the Iranian regime fall by June 30?,23,23,933426.1253240001,0,6.149000912901264,-273729.9312840934,-35901.67415597406,2026-06-30 00:00:00+00:00,331,0.006024096385542169,326
+military_geopolitics,13551,Trump ends Ukraine war in first 90 days?,67,67,1088751.141267,0,15.17518345586412,-329082.26666961855,-72309.6360790545,2025-04-24 00:57:31+00:00,332,0.0030120481927710845,330

@@ -1,0 +1,51 @@
+event_id,question,category,t0,deadline,n_pl6
+12837,Will $cult launch in 2024?,crypto,2024-12-08 23:13:00+00:00,2025-01-01 05:00:00+00:00,72
+63140,Will the Continuing Appropriations and Extensions Act (H.R.5371) be signed into law by December 31 2025?,other,2025-11-10 00:15:00+00:00,2026-01-01 05:00:00+00:00,15
+42364,"US forces in Venezuela by January 31, 2026?",military_geopolitics,2026-01-03 09:24:00+00:00,2026-02-01 05:00:00+00:00,14
+119590,"Will there be seven or eight announced new U.S. armed forces strikes against drug boats by January 31, 2026?",military_geopolitics,2026-01-30 06:15:00+00:00,2026-02-01 05:00:00+00:00,35
+19965,Trump ends all military aid to Ukraine before April?,military_geopolitics,2025-03-04 00:33:00+00:00,2025-04-01 05:00:00+00:00,0
+181822,"Gervonta Davis arrested by January 31, 2026?",sports,2026-01-29 02:11:00+00:00,2026-02-01 05:00:00+00:00,3
+66364,Will Quinnen Williams be traded before the 2025 NFL trade deadline,sports,2025-11-04 19:06:00+00:00,2025-11-05 00:00:00+00:00,0
+125369,"Will Trump meet with Netanyahu by December 29, 2025?",military_geopolitics,2025-12-26 23:07:00+00:00,2025-12-30 05:00:00+00:00,0
+40870,Will Israel raid Gaza aid flotilla by October 10?,military_geopolitics,2025-09-30 08:37:00+00:00,2025-10-11 05:00:00+00:00,2
+23948,Israel x Hamas ceasefire before 2026?,military_geopolitics,2025-10-08 21:32:00+00:00,2026-01-01 05:00:00+00:00,153
+160183,Iran Strike on Israel by December 31?,military_geopolitics,2026-02-28 06:29:00+00:00,2027-01-01 05:00:00+00:00,6
+10133,Will Trump announce his VP pick in July?,us_politics,2024-06-23 07:13:00+00:00,2024-08-01 05:00:00+00:00,86
+15928,Israel x Hamas ceasefire by March 31?,military_geopolitics,2025-01-13 15:32:00+00:00,2025-04-01 05:00:00+00:00,12
+17070,"Google Maps renames it ""Gulf of America"" before March?",other,2025-02-09 19:29:00+00:00,2025-03-01 05:00:00+00:00,16
+263723,Will the White House call a full lid by 6:30PM on March 16?,us_politics,2026-03-15 19:52:00+00:00,2026-03-17 05:00:00+00:00,0
+23828,North Korea missile test before June?,military_geopolitics,2025-05-07 23:20:00+00:00,2025-06-01 05:00:00+00:00,2
+166505,Will Epstein Data Set 9 be released before March?,us_politics,2026-01-30 16:01:00+00:00,2026-03-01 05:00:00+00:00,12
+24523,Will EU increase sanctions on Russia before July?,military_geopolitics,2025-05-15 02:44:00+00:00,2025-07-01 05:00:00+00:00,0
+164348,"Trump declares a national emergency by March 31, 2026?",us_politics,2026-01-29 23:20:00+00:00,2026-04-01 05:00:00+00:00,12
+75565,Jair Bolsonaro in jail by December 31?,other,2025-11-22 20:31:00+00:00,2026-01-01 05:00:00+00:00,12
+67960,North Korea missile launch by November 15?,military_geopolitics,2025-11-07 03:43:00+00:00,2025-11-16 05:00:00+00:00,5
+33867,Will the EU impose new tariffs on US goods in 2025?,macro_tariffs,2025-12-01 21:19:00+00:00,2026-01-01 05:00:00+00:00,128
+902285,Trump mugshot by Sep 1?,us_politics,2023-08-24 19:12:00+00:00,2023-09-02 05:00:00+00:00,13
+24899,Claude 4 released in May?,other,2025-05-22 15:43:00+00:00,2025-06-01 05:00:00+00:00,0
+48245,Trump strikes another drug boat by Oct 15?,military_geopolitics,2025-10-03 16:40:00+00:00,2025-10-16 05:00:00+00:00,7
+34351,Paetongtarn Shinawatra out as PM of Thailand by August 31?,other,2025-08-29 08:46:00+00:00,2025-09-01 05:00:00+00:00,32
+54965,Trump strikes another drug boat by Oct 15?,military_geopolitics,2025-10-14 18:29:00+00:00,2025-10-16 05:00:00+00:00,5
+145661,Will Amazon (AMZN) be the top performing Magnificent 7 company during the week of January 5?,other,2026-01-08 08:37:00+00:00,2026-01-09 00:00:00+00:00,0
+43327,Will Taylor Swift release a new original song by October 2?,entertainment,2025-09-29 19:41:00+00:00,2025-10-03 05:00:00+00:00,15
+13708,U.S. military action against Yemen in 2024?,military_geopolitics,2024-11-10 02:07:00+00:00,2025-01-01 05:00:00+00:00,15
+16817,Will Donald Trump visit the United Kingdom in 2025?,us_politics,2025-02-27 18:05:00+00:00,2026-01-01 05:00:00+00:00,33
+20315,Sea/Air ceasefire in Ukraine before May? ,military_geopolitics,2025-03-25 16:03:00+00:00,2025-05-01 05:00:00+00:00,18
+189738,Will an FBI top ten most wanted fugitive be captured by March 31?,us_politics,2026-03-12 16:31:00+00:00,2026-04-01 05:00:00+00:00,42
+63608,Trump strikes another drug boat by Oct 31?,military_geopolitics,2025-10-24 12:55:00+00:00,2025-11-01 05:00:00+00:00,0
+175486,"Will the NYC nurses strike end by February 28, 2026?",military_geopolitics,2026-02-20 05:24:00+00:00,2026-03-01 05:00:00+00:00,28
+37069,Taylor Swift announces new original album by September 7?,entertainment,2025-08-12 04:02:00+00:00,2025-09-08 05:00:00+00:00,0
+32593,Pump.fun buybacks $40M worth of $PUMP before September?,crypto,2025-08-19 22:41:00+00:00,2025-09-01 05:00:00+00:00,32
+903301,US call for Gaza ceasefire before March?,military_geopolitics,2024-02-17 06:59:00+00:00,2024-03-01 05:00:00+00:00,24
+107358,"Will Ciena (CIEN) be added to the S&P 500 by March 31, 2026?",other,2026-02-04 22:23:00+00:00,2026-04-01 05:00:00+00:00,46
+25818,Israel military action against Iran before 2026?,military_geopolitics,2025-06-13 00:00:00+00:00,2026-01-01 05:00:00+00:00,7
+16136,TikTok banned in 2025?,entertainment,2025-01-19 01:38:00+00:00,2026-01-01 05:00:00+00:00,16
+17155,Will Trump meet with Benjamin Netanyahu in his first 100 days?,military_geopolitics,2025-01-25 14:10:00+00:00,2025-04-29 12:00:00+00:00,0
+16191,Will BTS announce a new world tour in 2025?,entertainment,2025-07-01 17:03:00+00:00,2026-01-01 05:00:00+00:00,178
+38546,Han Duck-soo in jail by January 31?,other,2026-01-21 06:09:00+00:00,2026-02-01 05:00:00+00:00,55
+903219,Ethereum ETF approved by May 31?,crypto,2024-05-23 23:00:00+00:00,2024-06-01 05:00:00+00:00,132
+80936,Trump agrees to sell F-35 to Saudi Arabia by November 30?,us_politics,2025-11-18 22:38:00+00:00,2025-12-01 05:00:00+00:00,2
+11651,Will RFK Jr. drop out before September?,us_politics,2024-08-23 21:18:00+00:00,2024-09-01 05:00:00+00:00,28
+21903,Israel military action against Iran before July?,military_geopolitics,2025-06-12 23:59:00+00:00,2025-07-01 05:00:00+00:00,70
+31869,Robinhood larger than Coinbase before 2026?,crypto,2025-08-01 09:16:00+00:00,2026-01-01 05:00:00+00:00,19
+28628,"Israel x Iran ceasefire broken by March 31, 2026?",military_geopolitics,2026-02-28 06:19:00+00:00,2026-04-01 05:00:00+00:00,111

@@ -1,0 +1,53 @@
+set,question,W,end,n,vol,fnet,nfw,ffi_x,p_ffi,ofi_rel_x,p_ofi_rel,p_nfw,top5_x,p_top5,long_x,p_long,dp_x,p_dp
+A,Israel military action against Iran before July?,6,420,70,187413,-59277,0,-0.316,0.993,-0.359,0.697,0.704,0.483,0.965,0.0,0.521,0.002,0.415
+A,"Maduro out by March 31, 2026?",6,420,57,862087,-12049,2,-0.014,0.871,0.243,0.457,0.172,0.537,0.957,0.0,0.5,0.359,0.009
+A,US military action against Iran before July?,6,420,75,2023732,-1018941,0,-0.503,0.993,-0.34,0.77,0.645,0.553,0.914,0.0,0.5,0.001,0.388
+A,"US strikes Iran by February 28, 2026?",6,420,33,12147250,-922038,27,-0.076,0.956,-0.184,0.691,0.015,0.368,0.985,0.0,0.662,0.018,0.103
+A,Will Axiom be accused of insider trading?,6,420,0,999821,-616484,2,-0.617,,-0.523,,,0.753,,0.0,,0.0,
+C,"1,375+ Measles cases in U.S. by August 31?",6,420,0,374,0,0,0.0,,-0.532,,,0.557,,0.0,,-0.18,
+C,"1,415+ Measles cases in U.S. by September 12?",6,420,0,5,0,0,0.0,,1.0,,,1.0,,0.0,,0.1,
+C,"1,415+ Measles cases in U.S. by September 5?",6,420,0,1233,0,0,0.0,,0.515,,,0.894,,0.0,,-0.009,
+C,"1,425+ Measles cases in U.S. by September 30?",6,420,0,73,0,0,0.0,,-0.706,,,0.986,,0.0,,-0.26,
+C,"1,550+ Measles cases in U.S. by October 31?",6,420,4,6,0,0,0.0,,1.0,,,1.0,,0.0,,0.183,
+C,"1,600+ Measles cases in U.S. by October 31?",6,420,0,0,0,0,0.0,,0.0,,,0.0,,0.0,,0.0,
+C,2024 August hottest on record?,6,420,0,1081,0,0,-0.0,,0.898,,,0.987,,0.0,,-0.043,
+C,2025 January hottest on record?,6,420,0,12,3,3,0.266,,0.266,,,1.0,,0.0,,0.0,
+C,300+ Measles cases in U.S. before April?,6,420,4,1790,150,1,0.084,,0.689,,,0.791,,0.0,,-0.07,
+C,700+ Measles cases in U.S. before May?,6,420,0,4597,0,0,0.0,,0.986,,,0.988,,0.0,,0.08,
+C,Another 7.0 or above earthquake by December 15?,6,420,2,29205,-603,0,-0.021,,0.69,,,0.708,,0.0,,0.062,
+C,"Another 7.0 or above earthquake by March 31, 202",6,420,50,1416,-88,0,-0.062,0.912,0.123,0.363,0.549,0.805,0.873,0.0,0.5,0.015,0.069
+C,"Another 7.0 or above earthquake by March 31, 202",6,420,22,4172,1,1,0.0,0.065,0.495,0.239,0.022,0.604,0.891,0.0,0.5,0.001,0.37
+C,Another 7.0 or above earthquake by October 31?,6,420,18,14354,0,0,0.0,0.526,0.237,0.026,0.526,0.668,0.921,0.0,0.5,0.003,0.237
+C,Another 7.0 or above earthquake by September 30?,6,420,18,2659,0,0,0.0,0.474,0.117,0.184,0.5,0.76,0.921,0.0,0.5,-0.001,0.5
+C,Another 7.0 or above earthquake by September 30?,6,420,1,1373,0,0,0.0,,0.132,,,0.934,,0.0,,0.004,
+C,Earthquake 7.0 or above before August?,6,420,0,1217,-237,3,-0.195,,-0.587,,,0.819,,0.0,,0.11,
+C,Earthquake 7.0 or above before May?,6,420,0,152,0,0,0.0,,0.58,,,0.966,,0.0,,0.056,
+C,Earthquake 7.0 or above by August 31?,6,420,0,11035,0,0,0.0,,0.599,,,0.903,,0.0,,-0.0,
+C,Earthquake 7.0 or above by August 31?,6,420,5,2346,0,0,0.0,,0.756,,,0.963,,0.0,,0.0,
+C,Earthquake 7.0 or above by August 31?,6,420,18,26697,0,0,0.0,0.342,0.232,0.132,0.553,0.451,0.974,0.0,0.5,0.02,0.132
+C,Earthquake 7.0 or above by July 31?,6,420,0,18380,0,0,0.0,,0.504,,,0.859,,0.0,,0.009,
+C,Earthquake 7.0 or above by July 31?,6,420,5,101358,-7190,0,-0.071,,-0.168,,,0.91,,0.0,,0.002,
+C,Earthquake 7.0 or above by September 30?,6,420,0,827,0,0,0.0,,0.089,,,0.974,,0.0,,-0.06,
+C,Earthquake 7.0 or above in May?,6,420,0,19123,0,0,0.0,,-1.0,,,0.943,,0.0,,0.0,
+C,"Palisades wildfire burns 10,000 acres by Friday?",6,420,0,49723,-249,1,-0.005,,0.499,,,0.672,,0.0,,0.004,
+C,Will 2024 be the hottest year on record?,6,420,112,0,0,0,0.0,0.496,0.0,0.487,0.504,0.0,0.681,0.0,0.5,0.0,0.469
+C,Will 2024 have the hottest March on record?,6,420,24,1338,0,0,0.0,0.54,1.0,0.54,0.54,1.0,0.36,0.0,0.5,-0.038,0.98
+C,Will 2025 be the second hottest year on record?,6,420,90,7,0,0,0.0,0.505,1.0,0.005,0.511,1.0,0.192,0.0,0.5,0.027,0.071
+C,Will Beryl hit US as a hurricane?,6,420,1,1923,-35,2,-0.018,,-0.576,,,0.864,,0.0,,0.049,
+C,Will December 2025 be the 4th or lower hottest o,6,420,0,157,0,0,0.0,,0.764,,,1.0,,0.0,,-0.093,
+C,Will Detroit record the first snowfall?,6,420,1,1228,0,0,0.0,,0.481,,,0.808,,0.0,,0.363,
+C,Will February 2026 be the 4th or lower hottest o,6,420,29,490,100,1,0.204,0.017,0.271,0.417,0.067,0.77,0.65,0.0,0.5,0.054,0.05
+C,Will Francine hit US as a hurricane?,6,420,0,749,15,1,0.02,,0.409,,,0.912,,0.0,,-0.09,
+C,Will Helene make landfall at category 4 or stron,6,420,0,1454,64,4,0.044,,-0.758,,,0.872,,0.0,,-0.028,
+C,Will Melissa become a category 5 hurricane?,6,420,0,12,0,0,0.0,,0.575,,,1.0,,0.0,,-0.01,
+C,Will Melissa make landfall at category 1 or weak,6,420,0,703,0,0,0.0,,0.816,,,0.987,,0.0,,0.3,
+C,Will Milton make landfall as a category 3?,6,420,0,92839,-1962,6,-0.021,,-0.311,,,0.548,,0.0,,0.369,
+C,Will NASA estimate a 3% chance of asteroid hitti,6,420,9,9268,0,0,0.0,,-1.0,,,1.0,,0.0,,-0.0,
+C,Will November 2025 be the 3rd hottest on record?,6,420,0,441,0,0,0.0,,-0.441,,,0.914,,0.0,,-0.02,
+C,Will October 2025 be the 3rd hottest on record?,6,420,0,156,0,0,0.0,,1.0,,,1.0,,0.0,,0.12,
+C,Will there be 1850+ measles cases in the U.S. on,6,420,11,0,0,0,0.0,0.5,0.0,0.5,0.5,0.0,0.5,0.0,0.5,0.0,0.5
+C,Will there be 19 or more named storms during the,6,420,104,0,0,0,0.0,0.49,0.0,0.471,0.505,0.0,0.595,0.0,0.5,0.0,0.5
+C,Will there be at least 1400 measles cases in the,6,420,0,3608,0,0,0.0,,-0.0,,,0.666,,0.0,,0.01,
+C,Will there be at least 1400 measles cases in the,6,420,0,717,0,0,0.0,,-0.277,,,0.983,,0.0,,0.06,
+C,Will there be at least 20 measles cases in the U,6,420,0,225,0,0,0.0,,0.626,,,0.991,,0.0,,0.066,
+C,Will there be more than 14 named storms during A,6,420,0,169,0,0,0.0,,0.768,,,1.0,,0.0,,0.08,

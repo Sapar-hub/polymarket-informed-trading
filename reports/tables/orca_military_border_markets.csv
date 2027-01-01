@@ -1,0 +1,183 @@
+group,market_id,question,category,n,wins,mean_p
+B,516719,Russia x Ukraine ceasefire in 2025?,military_geopolitics,239,41.0,0.21786397709050792
+B,519628,Russia x Ukraine ceasefire before July?,military_geopolitics,40,0.0,0.27524749401444054
+B,563308,Israel x Hamas ceasefire by August 15?,military_geopolitics,25,3.0,0.24115041093918638
+B,563309,Israel x Hamas ceasefire by August 31?,military_geopolitics,25,1.0,0.2206466105019543
+B,551017,Israel x Hamas ceasefire before August?,military_geopolitics,24,8.0,0.28275783018520434
+B,616561,Israel x Hamas ceasefire by October 10?,military_geopolitics,23,17.0,0.26092383879827535
+B,537194,Russia x Ukraine ceasefire before October?,military_geopolitics,20,0.0,0.17929593956559428
+B,578140,Israel x Hamas ceasefire by October 31?,military_geopolitics,20,20.0,0.28412631853835657
+B,569679,Israel x Hamas ceasefire by September 15?,military_geopolitics,18,0.0,0.22643405157413346
+B,528977,Israel x Hamas ceasefire before July?,military_geopolitics,10,1.0,0.2381162036620728
+B,1466013,US x Iran ceasefire by March 6?,military_geopolitics,8,0.0,0.1447006957271794
+B,528805,Energy infrastructure ceasefire in Ukraine in March? ,military_geopolitics,7,0.0,0.165913858672951
+B,539788,Russia x Ukraine ceasefire before June?,military_geopolitics,7,0.0,0.2575651190817149
+B,552649,Israel x Iran ceasefire before July? ,military_geopolitics,7,0.0,0.1354832893774295
+B,555752,Israel x Hamas ceasefire by July 15?,military_geopolitics,7,3.0,0.3056275181847468
+B,573564,Russia x Ukraine ceasefire by August 31?,military_geopolitics,7,0.0,0.10495707457008442
+B,527882,Russia x Ukraine Ceasefire by Friday? ,military_geopolitics,6,0.0,0.05599256268054697
+B,541647,Israel x Hamas ceasefire before 2026?,military_geopolitics,6,0.0,0.30580661535959414
+B,569680,Israel x Hamas ceasefire by September 30?,military_geopolitics,6,0.0,0.11674382753614489
+B,704339,"Russia x Ukraine ceasefire by January 31, 2026?",military_geopolitics,6,0.0,0.08819121268931895
+B,507792,Israel x Hezbollah Ceasefire in 2024?,military_geopolitics,5,0.0,0.0874860049910747
+B,575008,Ukraine signs peace deal with Russia in 2025?,military_geopolitics,5,0.0,0.15920415260139154
+B,666696,"Israel x Iran ceasefire broken by March 31, 2026?",military_geopolitics,5,5.0,0.26604439499139826
+B,695572,Ukraine agrees to US-approved peace plan by Thursday?,military_geopolitics,4,0.0,0.271124865732001
+B,501863,Israel x Hamas ceasefire before September?,military_geopolitics,2,0.0,0.185
+B,526814,Sea/Air ceasefire in Ukraine before May? ,military_geopolitics,2,2.0,0.31
+B,528976,Israel x Hamas ceasefire before May?,military_geopolitics,2,0.0,0.24422170548459804
+B,537193,Israel x Hamas ceasefire before June?,military_geopolitics,2,0.0,0.2170240474982496
+B,566908,Israel x Iran ceasefire broken by October 31?,military_geopolitics,2,0.0,0.33000000000000007
+B,507115,Russia x Ukraine Ceasefire in 2024?,military_geopolitics,1,0.0,0.17
+B,516468,Israel x Hamas ceasefire by January 31?,military_geopolitics,1,0.0,0.3107510279086259
+B,518648,Israel announces ceasefire by January 16?,military_geopolitics,1,0.0,0.1925247457086673
+B,524162,Israel x Hamas ceasefire cancelled before April?,military_geopolitics,1,1.0,0.26
+B,578141,Russia x Ukraine ceasefire by August 23?,military_geopolitics,1,0.0,0.01992145794891079
+B,578142,Israel x Hamas ceasefire by August 23?,military_geopolitics,1,0.0,0.020401113397086532
+B,626070,Will Israel first announce ceasefire on October 8?,military_geopolitics,1,0.0,0.2529999794015208
+B,626071,Will Israel first announce ceasefire on October 9?,military_geopolitics,1,0.0,0.2633618062867284
+B,956387,"Thailand x Cambodia ceasefire by January 31, 2026?",military_geopolitics,1,0.0,0.23276923076923076
+B,957644,Israel x Hamas Ceasefire Phase II by January 31?,military_geopolitics,1,0.0,0.21999999999999997
+C,1106713,Khamenei out as Supreme Leader of Iran by January 31?,military_geopolitics,203,0.0,0.18567706369917267
+C,916732,Khamenei out as Supreme Leader of Iran by March 31?,military_geopolitics,179,96.0,0.2214628866734826
+C,546814,Will Zelenskyy wear a suit before July?,military_geopolitics,144,0.0,0.0512341479007401
+C,1180303,Khamenei out as Supreme Leader of Iran by February 28?,military_geopolitics,128,80.0,0.16926042778080114
+C,1227361,Will Iran close the Strait of Hormuz by March 31?,military_geopolitics,84,1.0,0.26136540565788957
+C,516947,Maduro out in 2025?,military_geopolitics,62,0.0,0.19739610434836294
+C,1469362,Will Mojtaba Khamenei be the next Supreme Leader of Iran?,military_geopolitics,42,1.0,0.26416504031071536
+C,516716,Khamenei out as Supreme Leader of Iran in 2025?,military_geopolitics,30,1.0,0.21263125491402432
+C,661699,Khamenei out as Supreme Leader of Iran by June 30?,military_geopolitics,21,16.0,0.2898024936811984
+C,1111834,Will the Iranian regime fall by January 31?,military_geopolitics,13,0.0,0.1198845171687867
+C,521607,Ukraine agrees to Trump mineral deal before April?,military_geopolitics,13,10.0,0.2623294864887369
+C,552656,Will Iran close the Strait of Hormuz before July?,military_geopolitics,12,2.0,0.218544669248477
+C,514497,Khamenei out as Supreme Leader of Iran by June 30?,military_geopolitics,11,0.0,0.2255815842155096
+C,516143,Will Putin meet with Trump in first 100 days?,military_geopolitics,11,8.0,0.2905318991145462
+C,520579,Israel and Saudi Arabia normalize relations in 2025?,military_geopolitics,10,0.0,0.1893122949051506
+C,551655,Major cyberattack on Iran in June?,military_geopolitics,10,0.0,0.20069689504308422
+C,1466036,US forces enter Iran by March 14?,military_geopolitics,9,0.0,0.15601243521220853
+C,553374,Will the Iranian regime fall in 2025?,military_geopolitics,9,0.0,0.22463085028051
+C,916440,"Maduro out by January 31, 2026?",military_geopolitics,8,4.0,0.20378418158556474
+C,513334,Will Assad remain President of Syria through 2024?,military_geopolitics,7,1.0,0.193746627624024
+C,519048,Zelenskyy out as Ukraine president before July?,military_geopolitics,7,0.0,0.2029357257989358
+C,566096,Will Hezbollah disarm in 2025?,military_geopolitics,7,0.0,0.16800000000052343
+C,506046,Will Ukraine hold Kursk through 2024?,military_geopolitics,6,0.0,0.28021682580495794
+C,663850,"Maduro out by March 31, 2026?",military_geopolitics,6,4.0,0.30161390457934295
+C,1466031,US forces enter Iran by March 7?,military_geopolitics,5,0.0,0.18538167073045114
+C,505016,Will Ukraine hold Kursk through October 31?,military_geopolitics,5,0.0,0.14059329940638307
+C,508746,Will Russia capture Kurakhove before December?,military_geopolitics,5,5.0,0.289392061053508
+C,514344,Will Russia abandon Syrian naval base before April?,military_geopolitics,5,1.0,0.30458490216647954
+C,516948,Israel withdraws from Gaza in 2025?,military_geopolitics,5,0.0,0.30729819454280116
+C,537888,Will Russia capture Kupiansk by December 31?,military_geopolitics,5,2.0,0.294000000002072
+C,537921,Will Zelenskyy wear a suit before June?,military_geopolitics,5,1.0,0.27920102735826824
+C,545879,Will Putin meet with Zelenskyy in 2025?,military_geopolitics,5,0.0,0.2495928361202416
+C,661700,Khamenei out as Supreme Leader of Iran in 2026?,military_geopolitics,5,0.0,0.2635774851100511
+C,956631,"US forces in Venezuela by January 31, 2026?",military_geopolitics,5,0.0,0.3305898317381363
+C,517817,Will Trump acquire Greenland in 2025?,military_geopolitics,4,0.0,0.13571395786836418
+C,537210,Will the U.S. agree to a trade deal with Israel before July?,military_geopolitics,4,2.0,0.31
+C,573700,"Trump, Putin, and Zelensky meet together by August 31?",military_geopolitics,4,0.0,0.1305836698867104
+C,253541,Hamas lose power in Gaza before February?,military_geopolitics,3,2.0,0.2841339645171848
+C,507472,Israeli forces enters Lebanon in September?,military_geopolitics,3,2.0,0.22979599622805558
+C,521586,Will Israel win Eurovision 2025?,military_geopolitics,3,0.0,0.059989909538214946
+C,524143,Will Trump audit Ukraine aid before May?,military_geopolitics,3,2.0,0.2533333333350897
+C,549334,Israel and Lebanon normalize relations in 2025?,military_geopolitics,3,0.0,0.07766666666681335
+C,567307,Will Putin meet with Zelenskyy by August 31?,military_geopolitics,3,0.0,0.23536473328149876
+C,576927,Will Trump meet with Putin by December 31?,military_geopolitics,3,2.0,0.24788221838328237
+C,665307,Will Iran close the Strait of Hormuz before 2027?,military_geopolitics,3,0.0,0.28365856977049647
+C,701041,Will Trump meet with Zelenskyy by December 31?,military_geopolitics,3,2.0,0.27223122567765673
+C,919772,Will Russia capture all of Myrnohrad by January 31?,military_geopolitics,3,3.0,0.24322881582441105
+C,1007260,Will Russia capture all of Pokrovsk by February 28?,military_geopolitics,2,2.0,0.28
+C,1094682,Maduro in U.S. custody by January 31?,military_geopolitics,2,0.0,0.2864476714789348
+C,1094735,Will María Corina Machado enter Venezuela by January 31?,military_geopolitics,2,0.0,0.3183082411203202
+C,1227362,Will Iran close the Strait of Hormuz by June 30?,military_geopolitics,2,0.0,0.33738406616755856
+C,1394087,Will Khamenei leave Iran by December 31?,military_geopolitics,2,0.0,0.3170237351356144
+C,1468352,Will Iran name a successor to Khamenei by March 6?,military_geopolitics,2,1.0,0.27487283446137867
+C,1516737,Will Iran name a successor to Khamenei by March 9?,military_geopolitics,2,0.0,0.2934714934831507
+C,251619,Russian Coup: Putin vs Wagner,military_geopolitics,2,0.0,0.20253901706632593
+C,504370,Iran Nuke in 2024?,military_geopolitics,2,0.0,0.15264787184354028
+C,510054,Will Russia recapture Sudzha before December?,military_geopolitics,2,0.0,0.2207399004724503
+C,514267,"Assad out as President of Syria by March 31, 2025?",military_geopolitics,2,0.0,0.29500000004257154
+C,515014,Assad leaves Syria before 2025?,military_geopolitics,2,0.0,0.27364825799976256
+C,518889,Will Donald Trump visit Russia in 2025?,military_geopolitics,2,0.0,0.16
+C,519695,Will Iran close the Strait of Hormuz in 2025?,military_geopolitics,2,0.0,0.195
+C,520679,Will Trump impose tariffs on Taiwan in the first 100 days?,military_geopolitics,2,2.0,0.2
+C,521498,Will Russia capture territory in Dnipropetrovsk Oblast by April 30?,military_geopolitics,2,0.0,0.35
+C,522057,"Ukraine recognizes Russian sovereignty over its territory by December 31, 2025?",military_geopolitics,2,0.0,0.2518358607974703
+C,524021,U.S. recognizes Russian sovereignty over Crimea in 2025? ,military_geopolitics,2,0.0,0.26
+C,524147,Will Trump meet with Volodymyr Zelenskyy in 2025?,military_geopolitics,2,0.0,0.225
+C,524285,US recognizes Russian sovereignty over Ukraine?,military_geopolitics,2,0.0,0.315
+C,535759,Will Israel finish in the 2025 Eurovision top 10?,military_geopolitics,2,0.0,0.24
+C,538340,Will Putin meet with Zelenskyy before July?,military_geopolitics,2,0.0,0.16940155387703887
+C,545880,Will Russia capture Pokrovsk by August 31?,military_geopolitics,2,0.0,0.2696710582500256
+C,546806,Will Russia capture Kostyantynivka by December 31?,military_geopolitics,2,1.0,0.29015131206936273
+C,553786,Khamenei out as Supreme Leader of Iran by July 31?,military_geopolitics,2,0.0,0.11480150438779774
+C,573701,"Trump, Putin, and Zelensky meet together by September 30?",military_geopolitics,2,0.0,0.21188195215301303
+C,576926,Will Trump meet with Putin by October 31?,military_geopolitics,2,0.0,0.1496638936424584
+C,577109,"Trump, Putin, and Zelensky meet by August 23?",military_geopolitics,2,0.0,0.06167011951143282
+C,578158,Will Putin meet with Zelenskyy by September 30?,military_geopolitics,2,0.0,0.11986417720051742
+C,595744,Will Russia capture all of Pokrovsk by December 31?,military_geopolitics,2,2.0,0.27635100127870643
+C,616565,Will Hamas release all Israeli hostages by October 31?,military_geopolitics,2,0.0,0.2917051342005871
+C,638519,Will Trump meet with Putin by November 30?,military_geopolitics,2,1.0,0.2
+C,1011869,Will the Bank of Russia decrease the key rate after the February Meeting?,military_geopolitics,1,0.0,0.023063059371771985
+C,1011870,Will the Bank of Russia make no change to the key rate after the February Meeting?,military_geopolitics,1,0.0,0.010769228568381983
+C,1096654,"US forces in Venezuela again by January 31, 2026?",military_geopolitics,1,0.0,0.25
+C,1116692,Maduro mugshot released by January 16?,military_geopolitics,1,0.0,0.22
+C,1126699,Will Venezuela give the US oil by January 31?,military_geopolitics,1,0.0,0.2600000000396873
+C,1198457,"Will Khamenei leave Iran by February 28, 2026?",military_geopolitics,1,0.0,0.0963516401318957
+C,1210025,Will any of Trump’s Greenland Tariffs go into effect by Feb 1?,military_geopolitics,1,0.0,0.3375624426147578
+C,1230790,Will Zelenskyy attend the World Economic Forum?,military_geopolitics,1,0.0,0.31179986373505475
+C,1328039,"US x Iran meeting by February 6, 2026?",military_geopolitics,1,0.0,0.30027676619472
+C,1336080,Odds of Khamenei being out as Supreme Leader by March 31 over 25% in February?,military_geopolitics,1,0.0,0.2542002876175615
+C,1466148,Iran x Israel/US conflict ends by March 7?,military_geopolitics,1,0.0,0.18000000001392313
+C,1468353,Will Iran name a successor to Khamenei by March 15?,military_geopolitics,1,0.0,0.27
+C,1469384,Will Alireza Arafi be the next Supreme Leader of Iran?,military_geopolitics,1,0.0,0.182
+C,1516728,Will Iran name a successor to Khamenei by March 8?,military_geopolitics,1,1.0,0.10987856533612841
+C,251457,Will Putin remain President of Russia through 2023?,military_geopolitics,1,0.0,0.14706922738831255
+C,251696,Will Sweden join NATO by August 31?,military_geopolitics,1,1.0,0.2677845114986726
+C,504900,Will Ukraine hold Kursk through Aug 31?,military_geopolitics,1,0.0,0.16963865070881443
+C,508499,Khamenei out as Supreme Leader of Iran in 2024?,military_geopolitics,1,0.0,0.21253436013705743
+C,512356,Hamas leadership out of Qatar before Trump in office?,military_geopolitics,1,0.0,0.25
+C,516720,Putin out as President of Russia in 2025?,military_geopolitics,1,0.0,0.09600325396609412
+C,516721,Netanyahu out by 2025?,military_geopolitics,1,0.0,0.09
+C,517962,Trump takes Panama Canal in 2025?,military_geopolitics,1,0.0,0.14
+C,519590,Will Trump sanction Russia before March?,military_geopolitics,1,0.0,0.25105066977393087
+C,524291,Will Trump visit Russia before July?,military_geopolitics,1,0.0,0.3
+C,524292,Will Trump withdraw the U.S. from NATO in 2025?,military_geopolitics,1,0.0,0.16
+C,524310,Will Ukraine agree to pay back U.S. aid before July?,military_geopolitics,1,0.0,0.2293038719714866
+C,525280,Ukraine agrees to Trump mineral deal by Friday?,military_geopolitics,1,0.0,0.058840780697440725
+C,526264,Will Zelenskyy apologize to Trump by Sunday?,military_geopolitics,1,0.0,0.17989819865364656
+C,526846,Will Zelensky wear suit next Trump meeting?,military_geopolitics,1,0.0,0.2
+C,527081,Will Trump meet with Putin in Saudi Arabia before June?,military_geopolitics,1,0.0,0.27
+C,528800,Israel retaliates against Houthis in March?,military_geopolitics,1,0.0,0.3491320420042183
+C,531541,Will Trump announce tariffs on Venezuela on April 2?,military_geopolitics,1,0.0,0.22999999999999998
+C,532897,Trump x Ukraine mineral deal signed before May?,military_geopolitics,1,1.0,0.2422355624620684
+C,536502,Will Trump meet with Vladimir Putin in 2025?,military_geopolitics,1,0.0,0.3037971688923277
+C,537683,Will Trump meet with Zelenskyy before June?,military_geopolitics,1,1.0,0.33
+C,537889,Will Russia capture Siversk by August 31?,military_geopolitics,1,0.0,0.26814207698990716
+C,537894,Will Trump announce withdrawal from Syria before July?,military_geopolitics,1,0.0,0.24
+C,543929,Israel parliament dissolved in 2025?,military_geopolitics,1,0.0,0.35
+C,544451,Will Israel launch a major ground offensive in Gaza by Friday?,military_geopolitics,1,0.0,0.24717989754676448
+C,545881,Will Russia capture territory in Dnipropetrovsk Oblast by June 30?,military_geopolitics,1,0.0,0.330000000002182
+C,546805,Will Russia capture Kostyantynivka by August 31?,military_geopolitics,1,0.0,0.32
+C,551479,Will Trump increase sanctions on Russia before August?,military_geopolitics,1,0.0,0.13
+C,552660,Iran x Israel conflict ends before July?,military_geopolitics,1,0.0,0.3102945296861097
+C,553385,Will the Iranian regime fall before July?,military_geopolitics,1,0.0,0.0750835045702788
+C,560559,Will Russia capture Pokrovsk by October 31?,military_geopolitics,1,0.0,0.35
+C,563623,Ahmed al-Sharaa out as leader of Syria in 2025?,military_geopolitics,1,0.0,0.25
+C,569825,Will Trump meet with Vladimir Putin in August?,military_geopolitics,1,0.0,0.1683714581352912
+C,570071,Will Hamas agree to disarm by December 31?,military_geopolitics,1,0.0,0.3
+C,571891,Will Donald Trump visit North Korea in 2025?,military_geopolitics,1,0.0,0.25
+C,573539, Will Trump meet with Putin by August 15?,military_geopolitics,1,0.0,0.16100000000855555
+C,577021,Will Trump and Zelenskyy shake hands for between 4 and 6 seconds?,military_geopolitics,1,0.0,0.0050200403212914005
+C,578173,Will Zelenskyy and Putin not meet?,military_geopolitics,1,0.0,0.18000000000000002
+C,595723,Will Russia capture Myrnohrad by December 31?,military_geopolitics,1,0.0,0.2796340144638118
+C,627988,Will Hamas release all Israeli hostages by October 15?,military_geopolitics,1,0.0,0.2900000001480427
+C,635801,Will Russia capture Siversk by November 30?,military_geopolitics,1,0.0,0.3
+C,637089,Will Trump talk to Nicolás Maduro by December 31?,military_geopolitics,1,0.0,0.3000000000232758
+C,642529,Will Russia capture all of Pokrovsk by November 30?,military_geopolitics,1,0.0,0.35
+C,642531,Will Russia capture Lyman by November 30?,military_geopolitics,1,0.0,0.35
+C,658462,Will Trump talk to Nicolás Maduro in November?,military_geopolitics,1,1.0,0.208
+C,670027,Will Russia capture all of Myrnohrad by November 30?,military_geopolitics,1,0.0,0.2
+C,670028,Will Russia capture all of Myrnohrad by December 31?,military_geopolitics,1,1.0,0.3443806783288745
+C,956635,Will Russia capture all of Myrnohrad by January 15?,military_geopolitics,1,0.0,0.25
+C,965255,"Maduro out by February 28, 2026?",military_geopolitics,1,1.0,0.17840013491309648
+D,1040389,"Will Donald Trump say ""nuclear"" 3+ times during Israel President events on December 29?",entertainment,2,0.0,0.3000000000226395

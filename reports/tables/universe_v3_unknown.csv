@@ -1,0 +1,16 @@
+category,status,n
+crypto,fifty_fifty,9
+crypto_short,fifty_fifty,1
+crypto_short,open,1
+elections,open,6
+entertainment,fifty_fifty,17
+military_geopolitics,fifty_fifty,3
+military_geopolitics,open,2
+other,closed_other_or_cancelled,2
+other,fifty_fifty,13
+other,inconsistent,1
+other,open,4
+sports,closed_other_or_cancelled,6
+sports,fifty_fifty,967
+sports,open,4
+us_politics,fifty_fifty,4

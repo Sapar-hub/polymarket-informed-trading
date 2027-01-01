@@ -1,0 +1,21 @@
+id,question,quality,counted,same_news,audit_minus_window_end_min,audit_minus_news_min,error,main,storyA,comment,notes
+1,Will Nikki Haley endorse Trump before June?,upper_bound,True,True,131.0,0.0,False,True,False,,Сказано на выступлении раньше в тот же день; формального endorsement не было
+2,Clavicular charged again by June 30?,coarse,False,True,-1331.0,-1451.0,False,True,False,,Точное время не найдено
+3,Japan prime minister Ishiba out in 2025?,upper_bound,True,False,66632.0,66473.0,False,True,False,другая новость: ключ — сообщения 23.07 о возможном уходе; аудит — отставка 07.09,"Более ранний сигнал: вечером 06.09 его уговаривали уйти, время публикации не найдено"
+4,Paetongtarn Shinawatra out as PM of Thailand by December 31?,coarse,False,True,90.0,-48.0,False,True,False,,Альтернатива: отстранение судом 2025-07-01
+5,Khamenei out as Supreme Leader of Iran by February 28?,upper_bound,True,True,502.0,354.0,False,False,True,,Раньше: Channel 12 и Нетаньяху о признаках гибели; удар 06:15Z. Сюжет набора A
+6,US bank failure by March 31?,exact,True,True,111.0,-167.0,False,True,False,,
+7,"Will there be seven or eight announced new U.S. armed forces strikes against drug boats by January 31, 2026?",disputed,False,True,121.0,-18.0,False,True,False,,"Рынок на счёт ударов: скачок мог вызвать другой удар, напр. 30-31.12.2025"
+8,Yoon out as president of South Korea in 2025?,exact,True,False,4478.0,4357.0,False,True,False,другая новость: ключ — суд назвал дату решения 01.04; аудит — само решение 04.04,Чтение началось около 02:00Z
+9,New Pope in 2025?,exact,True,True,118.0,-9.0,False,True,False,,Альтернатива: госпитализация 14.02.2025
+10,25% aluminum tariff in effect before May?,upper_bound,True,False,-42604.0,-42724.0,False,True,False,другая новость: ключ — повышение для Канады 11.03; аудит — объявление пошлины 09.02 (известно заранее),Альтернатива: вступление в силу в марте 2025
+11,Missing Epstein cell footage released in 2025?,coarse,False,True,-1215.0,-1338.0,False,True,False,,"Сначала CBS писал, что минуты нет; позже поправил"
+12,Israel x Hamas ceasefire cancelled before April?,exact,True,True,104.0,-39.0,False,False,False,,Точность примерно до получаса
+13,TikTok sale announced by March 31?,upper_bound,True,True,238.0,16.0,False,True,False,,"Альтернативы: рамочная сделка в сентябре 2025, закрытие 22.01.2026"
+14,Elon out of Trump administration before July?,upper_bound,True,True,207.0,62.0,False,True,False,,
+15,Trump convicted of felony before Election?,exact,True,True,145.0,21.0,False,True,False,,О готовом вердикте стало известно после записки 20:20Z
+16,Will an open-source AI model become Top 3 this year?,NOT_FOUND,False,True,,,False,True,False,,Дата попадания открытой модели в топ-3 не подтверждена
+17,Palmer Luckey Erebor Bank chartered in 2025?,upper_bound,True,True,120.0,0.0,False,True,False,,
+18,Will Chamath launch a SPAC in 2025?,upper_bound,True,True,249.0,-39.0,False,True,False,,Время подачи S-1 в EDGAR может быть раньше
+19,Lecornu  out as French PM by October 31?,upper_bound,True,True,150.0,13.0,False,False,False,,
+20,Matt Gaetz out as Congressman in 2024?,upper_bound,True,True,126.0,-2.0,False,True,False,,Раньше в тот же день Трамп выдвинул его в генпрокуроры: рынок мог прыгнуть на этом

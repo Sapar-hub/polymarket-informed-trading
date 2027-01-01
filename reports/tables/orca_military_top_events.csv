@@ -1,0 +1,41 @@
+cluster,question,n,wins,exp,excess,wallets,universe,cluster_type,by,rank
+114242,"US strikes Iran by February 18, 2026?",1088,641.0,220.68856024321556,420.3114397567844,454,u1,event_id,excess,1
+162818,Khamenei out as Supreme Leader of Iran by February 28?,128,80.0,21.665334755942546,58.334665244057454,84,u1,event_id,excess,2
+102773,Khamenei out as Supreme Leader of Iran by March 31?,179,96.0,39.641856714553384,56.358143285446616,95,u1,event_id,excess,3
+151953,"Will US or Israel strike Iran by February 15, 2026?",45,25.0,9.91132174454962,15.08867825545038,24,u1,event_id,excess,4
+168115,"Israel strikes Iran by February 28, 2026?",18,18.0,3.271552015305371,14.728447984694629,14,u1,event_id,excess,5
+114242,"US strikes Iran by February 18, 2026?",1088,641.0,220.68856024321556,420.3114397567844,454,u1,event_id,n,1
+16108,Russia x Ukraine ceasefire in 2025?,239,41.0,52.06949052463139,-11.06949052463139,127,u1,event_id,n,2
+143573,Khamenei out as Supreme Leader of Iran by January 31?,203,0.0,37.69244393093205,-37.69244393093205,101,u1,event_id,n,3
+102773,Khamenei out as Supreme Leader of Iran by March 31?,179,96.0,39.641856714553384,56.358143285446616,95,u1,event_id,n,4
+13551,Trump ends Ukraine war in first 90 days?,166,4.0,44.87203199353204,-40.87203199353204,89,u1,event_id,n,5
+iran|2026-02-28,"Israel x Iran ceasefire broken by March 31, 2026?",798,654.0,162.03821078236325,491.96178921763675,358,u1,story,excess,1
+iran|2026-03-04,Khamenei out as Supreme Leader of Iran by March 31?,310,177.0,61.90101736396117,115.09898263603884,166,u1,story,excess,2
+israel|2025-10-09,Israel x Hamas ceasefire by October 31?,50,37.0,13.781976161571757,23.21802383842824,28,u1,story,excess,3
+iran|2025-06-13,Israel strike on Iranian nuclear facility before July?,29,19.0,6.80943294900595,12.19056705099405,22,u1,story,excess,4
+m552650|2025-07-01,Fordow nuclear facility destroyed before July?,41,20.0,10.641322887215788,9.358677112784212,28,u1,story,excess,5
+iran|2026-02-28,"Israel x Iran ceasefire broken by March 31, 2026?",798,654.0,162.03821078236325,491.96178921763675,358,u1,story,n,1
+iran|2026-02-01,"Israel strikes Iran by January 31, 2026?",423,39.0,90.41903115769793,-51.41903115769793,200,u1,story,n,2
+iran|2026-03-04,Khamenei out as Supreme Leader of Iran by March 31?,310,177.0,61.90101736396117,115.09898263603884,166,u1,story,n,3
+ukrain|2026-01-01,Russia x Ukraine ceasefire in 2025?,248,41.0,53.99918300923329,-12.99918300923329,132,u1,story,n,4
+ukrain|2025-04-24,Trump ends Ukraine war in first 90 days?,166,4.0,44.87203199353204,-40.87203199353204,89,u1,story,n,5
+114242,"US strikes Iran by February 18, 2026?",1088,641.0,220.68856024321556,420.3114397567844,454,u2,event_id,excess,1
+162818,Khamenei out as Supreme Leader of Iran by February 28?,128,80.0,21.665334755942546,58.334665244057454,84,u2,event_id,excess,2
+102773,Khamenei out as Supreme Leader of Iran by March 31?,179,96.0,39.641856714553384,56.358143285446616,95,u2,event_id,excess,3
+168115,"Israel strikes Iran by February 28, 2026?",18,18.0,3.271552015305371,14.728447984694629,14,u2,event_id,excess,4
+38357,Israel x Hamas ceasefire by October 31?,20,20.0,5.682526370767132,14.317473629232868,10,u2,event_id,excess,5
+114242,"US strikes Iran by February 18, 2026?",1088,641.0,220.68856024321556,420.3114397567844,454,u2,event_id,n,1
+236840,US x Iran ceasefire by May 31?,314,47.0,65.534741580627,-18.534741580627006,135,u2,event_id,n,2
+16108,Russia x Ukraine ceasefire in 2025?,239,41.0,52.06949052463139,-11.06949052463139,127,u2,event_id,n,3
+158299,US forces enter Iran by March 14?,214,0.0,48.18230162244351,-48.18230162244351,126,u2,event_id,n,4
+143573,Khamenei out as Supreme Leader of Iran by January 31?,203,0.0,37.69244393093205,-37.69244393093205,101,u2,event_id,n,5
+iran|2026-02-28,"Israel x Iran ceasefire broken by March 31, 2026?",771,632.0,156.24323833642765,475.7567616635723,353,u2,story,excess,1
+iran|2026-03-04,Khamenei out as Supreme Leader of Iran by March 31?,310,177.0,61.90101736396117,115.09898263603884,166,u2,story,excess,2
+iran|2026-04-15,Iran x Israel/US conflict ends by April 15?,32,32.0,8.17032680441701,23.829673195582988,27,u2,story,excess,3
+israel|2025-10-09,Israel x Hamas ceasefire by October 31?,50,37.0,13.781976161571757,23.21802383842824,28,u2,story,excess,4
+ukrain|2026-06-30,"Russia x Ukraine ceasefire by June 30, 2026?",17,17.0,3.7055690642977943,13.294430935702206,10,u2,story,excess,5
+iran|2026-02-28,"Israel x Iran ceasefire broken by March 31, 2026?",771,632.0,156.24323833642765,475.7567616635723,353,u2,story,n,1
+iran|2026-02-01,"Israel strikes Iran by January 31, 2026?",408,36.0,86.79268185908855,-50.79268185908854,195,u2,story,n,2
+iran|2026-03-31,Will the U.S. invade Iran by March 31?,362,2.0,71.7162214444268,-69.7162214444268,203,u2,story,n,3
+iran|2026-03-04,Khamenei out as Supreme Leader of Iran by March 31?,310,177.0,61.90101736396117,115.09898263603884,166,u2,story,n,4
+ukrain|2026-01-01,Russia x Ukraine ceasefire in 2025?,248,41.0,53.99918300923329,-12.99918300923329,132,u2,story,n,5

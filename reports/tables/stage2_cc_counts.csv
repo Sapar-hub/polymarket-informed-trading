@@ -1,0 +1,7 @@
+step,jumps,YES,NO,clusters,median_controls
+jumps in core deadline markets,7602,3547,4055,,
+window inside market life,5755,2629,3126,,
+one per event_id and 6 h,4704,1967,2737,,
+no story A,4624,1909,2715,3231.0,1.0
+>= 3 controls (main),1236,360,876,995.0,6.0
+with verified news,40,40,0,38.0,6.0

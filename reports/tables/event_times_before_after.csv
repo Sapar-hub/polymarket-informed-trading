@@ -1,0 +1,11 @@
+event_id,t_first_public_utc_before,t_official_utc_before,timestamp_quality_before,t_first_public_utc_after,t_official_utc_after,timestamp_quality_after
+iran_strike_2025_06_13,2025-06-12T23:30:00Z,,10min,2025-06-12T23:30:00Z,,10min
+us_strike_2025_06_21,2025-06-21T23:50:00Z,2025-06-22T02:02:00Z,minute,2025-06-21T23:50:59Z,2025-06-22T02:02:00Z,second
+iran_strike_2026_02_28,2026-02-28T06:15:00Z,,minute,2026-02-28T06:15:00Z,2026-02-28T10:02:50Z,minute
+maduro_2026_01_03,2026-01-03T06:00:00Z,2026-01-03T09:25:00Z,minute,2026-01-03T06:00:00Z,2026-01-03T09:21:19Z,second
+tariff_pause_2025_04_09,2025-04-09T17:18:00Z,2025-04-09T17:18:00Z,minute,2025-04-09T17:18:40Z,2025-04-09T17:18:40Z,second
+china_tariff_2025_10_10,,2025-10-10T20:50:00Z,minute,2025-10-10T14:57:52Z,2025-10-10T20:50:01Z,second
+zachxbt_2026_02_26,,,TODO,2026-02-26T13:41:04Z,2026-02-26T13:41:04Z,second
+iran_moratorium_2026,2026-03-23T11:04:00Z,2026-03-23T11:04:00Z,minute,2026-03-23T11:23:40Z,2026-03-23T11:23:40Z,second
+cbs_interview_2026_03_09,,,TODO,,,TODO
+iran_post_2026_03_23,2026-03-23T11:04:00Z,2026-03-23T11:04:00Z,minute,2026-03-23T11:23:40Z,2026-03-23T11:23:40Z,second

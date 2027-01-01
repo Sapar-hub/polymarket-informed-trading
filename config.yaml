@@ -1,0 +1,83 @@
+# Stage 1 parameters (calibration + wallet-level tests). All thresholds live here.
+seed: 20261127
+paths:
+  trades_glob: data/raw/vgregoire/trades/*/*/*/*.parquet
+  vg_markets: data/raw/vgregoire/markets.parquet
+  vg_events: data/raw/vgregoire/events.parquet
+  vg_user_features: data/raw/vgregoire/user_features.parquet
+  sii_markets: data/raw/sii/markets.parquet
+  interim: data/interim/stage1
+  processed: data/processed
+  tables: reports/tables
+  figures: reports/figures
+duckdb:
+  threads: 6
+  memory_limit: 18GB   # ~60% of 31 GiB RAM
+  max_temp: 40GiB
+sample_end_utc: "2026-03-29T23:59:59Z"
+# exchange / adapter contracts that must never appear as end-user wallets
+contract_addresses:
+  - "0x4bfb41d5b3570defd03c39a9a4d8de6bd8b8982e"  # CTF Exchange V1
+  - "0xc5d563a36ae78145c45a50134d48a1215220f80a"  # NegRisk CTF Exchange V1
+  - "0xd91e80cf2e7be2e162c6513ced06f1dd0da35296"  # NegRisk adapter
+  - "0x4d97dcd97ec945f40cf65f87097ace5ea0476045"  # ConditionalTokens
+  - "0x0000000000000000000000000000000000000000"
+step01:
+  n_random_trade_ids: 100
+  complement_tolerance: 0.02
+universe:
+  min_unique_wallets: 20
+  category_check_n: 200
+  type_check_n: 100
+  category_min_accuracy: 0.85
+  # step 4b: include by PLANNED end (SII end_date AND vgregoire expiration_time) <= sample end, not by actual resolution
+  sample_end: "2026-03-29 23:59:59+00:00"
+positions:
+  held_frac_min: 0.5
+  mm_top_trade_quantile: 0.999
+  n_wallet_buckets: 16          # step 3 processes wallets in hash buckets (disk/RAM bound)
+  mm_roundtrip_frac: 0.30
+  mm_roundtrip_hours: 1.0
+  mm_median_hold_minutes: 10
+  mm_min_markets: 10   # roundtrip / hold criteria only for wallets with >= this many non-crypto_short markets
+  fresh_age_days: 7
+  fresh_max_markets: 3
+  longshot_usdc: 2500
+  longshot_p: 0.35
+  longshot_grid_usdc: [500, 1000, 2500, 5000]
+  longshot_grid_p: [0.2, 0.35, 0.5]
+calibration:
+  n_bins: 20
+  horizons_hours: [1, 24, 168, 720]
+  burn_in_months: 3
+  min_events: 50                # calibrator cell needs >= 50 events, >= 20 Yes and >= 20 No markets (decision #51)
+  min_yes_markets: 20
+  min_no_markets: 20
+  slope_bounds: [0.33, 3.0]     # Platt fits outside -> rejected, fall back to the parent cell (event-robust slopes are <= 1.84)
+  intercept_abs_max: 5.0
+  bootstrap_reps: 500
+  leave_out_top_events: 10      # step 4c: refit without the top-k excess-YES events
+tests:
+  min_positions_wallet: 3
+  mc_sims: 10000
+  mc_min_positions: 5
+  exact_max_n: 2000
+  q_levels: [0.01, 0.05, 0.10]
+  synthetic_n: 500
+  synthetic_pi: [0.6, 0.8, 1.0]
+  # step 5 implementation (decision #43): exact / saddlepoint p-values instead of 10k-sim MC (MC floor 1e-4 cannot pass BH over ~1e6 wallets)
+  stake_enum_max: 16384         # exact enumeration of the stake statistic when prod(k_g+1) <= this
+  hybrid_combos: 64             # heavy groups enumerated exactly, saddlepoint for the rest
+  hybrid_share: 0.0             # wallets > dp_max_groups events with p < 0.2: heavy groups (>= 5% of variance) enumerated, saddle for the rest
+  dp_max_groups: 300            # stake: conservative lattice DP (values rounded up to a grid) up to this many events per wallet
+  dp_max_bins: 32768
+  dp_sd_frac: 0.05              # grid step <= dp_sd_frac * sd / sqrt(n_events)
+  p_clip: 0.0001                # H0 probabilities clipped to [p_clip, 1 - p_clip]
+  mc_validate_sims: 200000      # MC sims for validating the approximations
+  validate_n_wallets: 300
+  primary_pvalue: p_ev_s_cal    # event model, stake-weighted, H0 = p_cal
+profiles:
+  orca_max_categories: 2
+  orca_min_longshot_winrate: 0.75
+  orca_min_longshots: 3
+  lifecycle_max_markets: 3
